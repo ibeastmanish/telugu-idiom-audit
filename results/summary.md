@@ -4,12 +4,12 @@
 
 | Tokenizer | Tokens per Telugu word | Telugu tokens per idiom | Tokens for the same idea in English |
 |---|---|---|---|
-| GPT-4 (cl100k) | 12.68 | 48.4 | 10.8 |
-| GPT-4o (o200k) | 3.28 | 12.4 | 10.6 |
-| mBERT | 3.86 | 14.7 | 12.6 |
-| XLM-R | 2.56 | 9.7 | 13.0 |
-| NLLB-200 | 2.72 | 10.3 | 12.7 |
-| mT5 | 2.67 | 10.2 | 14.1 |
+| GPT-4 (cl100k) | 12.65 | 48.1 | 9.5 |
+| GPT-4o (o200k) | 3.28 | 12.4 | 9.3 |
+| mBERT | 3.86 | 14.6 | 10.6 |
+| XLM-R | 2.56 | 9.6 | 10.9 |
+| NLLB-200 | 2.71 | 10.2 | 10.6 |
+| mT5 | 2.67 | 10.1 | 12.2 |
 
 ## Tokens per idiom
 
@@ -19,7 +19,7 @@
 | 2 | Chethulu kaalaka aakulu pattukunnatlu | 4 | 60 | 10 | 13 | 9 | 10 | 9 |
 | 3 | Kondanu thavvi elukanu pattinatlu | 4 | 54 | 14 | 14 | 12 | 13 | 12 |
 | 4 | Notlo pacchi velakkaaya paddatlu | 4 | 54 | 12 | 16 | 11 | 12 | 11 |
-| 5 | Pilliki chelagaatam elukaku praana-sankatam | 4 | 62 | 17 | 20 | 15 | 16 | 14 |
+| 5 | Pilliki chelagaatam elukaku praanasankatam | 4 | 62 | 17 | 20 | 15 | 16 | 14 |
 | 6 | Kanche chenu mesinatlu | 3 | 34 | 10 | 9 | 7 | 7 | 7 |
 | 7 | Agniki aajyam posinatlu | 3 | 42 | 11 | 10 | 8 | 9 | 9 |
 | 8 | Doorapu kondalu nunupu | 3 | 34 | 10 | 10 | 8 | 9 | 9 |
@@ -27,7 +27,7 @@
 | 10 | Aakaasaaniki nicchena veyadam | 3 | 42 | 10 | 15 | 10 | 9 | 9 |
 | 11 | Kukka thoka pattukuni Godari eedinatlu | 5 | 62 | 14 | 15 | 12 | 12 | 12 |
 | 12 | Thaati chettu kinda paalu thaaginatlu | 5 | 54 | 12 | 14 | 9 | 10 | 11 |
-| 13 | Atyaashe praana-sankatam | 2 | 34 | 9 | 13 | 9 | 9 | 8 |
+| 13 | Atyaashe praanasankatam | 2 | 34 | 9 | 13 | 9 | 9 | 8 |
 | 14 | Andani draaksha pullana | 3 | 36 | 10 | 13 | 8 | 8 | 8 |
 | 15 | Adavilo kaasina vennela | 3 | 36 | 10 | 13 | 9 | 9 | 8 |
 | 16 | Pundu meeda kaaram challinatlu | 4 | 44 | 10 | 11 | 7 | 9 | 9 |
@@ -36,7 +36,7 @@
 | 19 | Guddi kante mella melu | 4 | 38 | 12 | 11 | 7 | 8 | 9 |
 | 20 | Chankalo pillanu pettukuni ooranthaa vethikinatlu | 5 | 76 | 16 | 20 | 13 | 15 | 13 |
 | 21 | Oka oralo rendu katthulu imadavu | 5 | 46 | 15 | 12 | 12 | 12 | 13 |
-| 22 | Asale ledante aaru mooralu pegu bayataku vacchindi | 7 | 68 | 18 | 23 | 12 | 13 | 16 |
+| 22 | Asale kothi aapai kallu thaaginatlu | 5 | 50 | 14 | 17 | 10 | 11 | 11 |
 | 23 | Aadaleka maddela odu annatlu | 4 | 44 | 11 | 14 | 10 | 10 | 9 |
 | 24 | Gorutho poyedaaniki goddali daaka thecchukunnatlu | 5 | 84 | 18 | 25 | 16 | 16 | 15 |
 | 25 | Gurivinda ginja thana nalupu eraganatlu | 5 | 54 | 17 | 18 | 15 | 14 | 13 |
@@ -74,7 +74,7 @@
 | 57 | Pitta konchem kootha ghanam | 4 | 34 | 11 | 13 | 7 | 7 | 9 |
 | 58 | Rotlo thalapetti rokati potuku veravadamaa | 5 | 64 | 20 | 23 | 17 | 16 | 14 |
 | 59 | Shivudi aagna lenede cheemainaa kuttadu | 5 | 58 | 18 | 18 | 13 | 13 | 13 |
-| 60 | Chethulu jodinchi namaskaaram pettadam | 4 | 56 | 12 | 16 | 10 | 11 | 10 |
+| 60 | Illu alakagaane pandaga kaadu | 4 | 40 | 11 | 14 | 8 | 9 | 9 |
 | 61 | Gaaliki poye pelapindini Krishnaarpanam annatlu | 5 | 78 | 19 | 23 | 15 | 17 | 15 |
 | 62 | Chaapa kinda neerulaa | 3 | 26 | 8 | 7 | 5 | 6 | 7 |
 | 63 | Aavu chelo mesthe dooda gattuna mesthundaa | 6 | 62 | 18 | 21 | 15 | 14 | 14 |
@@ -84,19 +84,19 @@
 | 67 | Neeti meeda raathalu | 3 | 24 | 6 | 5 | 4 | 4 | 6 |
 | 68 | Udataa bhakti | 2 | 18 | 7 | 5 | 4 | 5 | 5 |
 | 69 | Pulini choosi nakka vaathalu pettukunnatlu | 5 | 68 | 13 | 18 | 11 | 11 | 13 |
-| 70 | Chethi chamuru choosukovaadam | 3 | 36 | 9 | 12 | 6 | 8 | 7 |
+| 70 | Andariki shakunaalu cheppe balli kudithilo paddatlu | 6 | 82 | 19 | 23 | 14 | 13 | 15 |
 | 71 | Kannullo nippulu posukovaadam | 3 | 52 | 11 | 15 | 8 | 9 | 8 |
 | 72 | Brahma padaartham | 2 | 26 | 7 | 10 | 4 | 6 | 5 |
 | 73 | Gomukha vyaaghram | 2 | 26 | 9 | 9 | 6 | 5 | 5 |
 | 74 | Gaaradi vidya | 2 | 20 | 5 | 7 | 4 | 4 | 4 |
-| 75 | Kantiki nidra kadupuki annam lekapovadam | 5 | 62 | 17 | 19 | 10 | 13 | 11 |
+| 75 | Chevilo joreega | 2 | 22 | 8 | 8 | 6 | 6 | 6 |
 | 76 | Addhe intlo kaapuram unnatlu | 4 | 50 | 11 | 13 | 8 | 9 | 9 |
 | 77 | Engili chettho kaakini koodaa tholanatlu | 5 | 60 | 13 | 17 | 13 | 14 | 13 |
 | 78 | Kaakarakaaya ante keekarakaaya annatlu | 4 | 52 | 11 | 17 | 10 | 11 | 10 |
 | 79 | Donga chethiki thaalaalu icchinatlu | 4 | 52 | 11 | 16 | 8 | 9 | 9 |
 | 80 | Maatalu kotalu daatuthaayi kaani chethalu gadapa daatavu | 7 | 70 | 20 | 21 | 13 | 16 | 18 |
 | 81 | Eluka thoka thecchi endabettinatlu | 4 | 54 | 14 | 16 | 11 | 12 | 11 |
-| 82 | Kalalo koodaa oohinchani-di | 3 | 34 | 10 | 10 | 6 | 7 | 8 |
+| 82 | Appu chesi pappu koodu | 4 | 36 | 10 | 10 | 6 | 7 | 7 |
 | 83 | Kaalam kalisi raakapothe thaade paamai karusthundi | 6 | 68 | 18 | 21 | 11 | 11 | 13 |
 | 84 | Guddeddu chelo paddatlu | 3 | 44 | 12 | 14 | 9 | 9 | 9 |
 | 85 | Chintha chacchinaa pulupu chaavadu | 4 | 44 | 12 | 13 | 11 | 10 | 11 |
@@ -108,7 +108,7 @@
 | 91 | Mullu karratho podichinatlu | 3 | 46 | 12 | 14 | 9 | 10 | 9 |
 | 92 | Mattilo maanikyam | 2 | 30 | 7 | 8 | 7 | 7 | 7 |
 | 93 | Modatike mosam raavadam | 3 | 32 | 9 | 10 | 5 | 6 | 7 |
-| 94 | Vari pindilo uppu kalipinatlu | 4 | 50 | 12 | 12 | 10 | 11 | 10 |
+| 94 | Paalallo neellu kalipinatlu | 3 | 46 | 10 | 11 | 7 | 8 | 7 |
 | 95 | Vaapunu choosi balam anukovadam | 4 | 42 | 10 | 14 | 8 | 8 | 9 |
 | 96 | Vitthanam okadaithe mokka marokati vasthundaa | 5 | 64 | 17 | 21 | 11 | 13 | 13 |
 | 97 | Velugu venuka cheekati | 3 | 32 | 9 | 12 | 6 | 6 | 8 |
