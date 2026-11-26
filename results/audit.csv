@@ -1,0 +1,631 @@
+id,transliteration,tokenizer,telugu_words,telugu_tokens,tokens_per_word,english_literal_tokens,telugu_pieces
+1,Pappulo kaalu veyadam,GPT-4 (cl100k),3,32,10.67,9,� | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+1,Pappulo kaalu veyadam,GPT-4o (o200k),3,8,2.67,9,ప | ప్ప | ులో |  క | ాలు |  వే� | � | డం
+1,Pappulo kaalu veyadam,mBERT,3,10,3.33,10,ప | ##ప్ | ##పు | ##లో | క | ##ాలు | వ | ##ే | ##య | ##డం
+1,Pappulo kaalu veyadam,XLM-R,3,7,2.33,10,▁ప | ప్పు | లో | ▁ | కాలు | ▁వేయ | డం
+1,Pappulo kaalu veyadam,NLLB-200,3,7,2.33,11,▁ప | ప్పు | లో | ▁క | ాలు | ▁వేయ | డం
+1,Pappulo kaalu veyadam,mT5,3,7,2.33,11,▁ప | ప్పు | లో | ▁ | కాలు | ▁వే | యడం
+2,Chethulu kaalaka aakulu pattukunnatlu,GPT-4 (cl100k),4,60,15.0,6,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+2,Chethulu kaalaka aakulu pattukunnatlu,GPT-4o (o200k),4,10,2.5,5,చ | ేత | ులు |  కాల | ాక |  ఆక | ులు |  పట్ట | ుకున్న | ట్లు
+2,Chethulu kaalaka aakulu pattukunnatlu,mBERT,4,13,3.25,5,చ | ##ేత | ##ులు | క | ##ాల | ##ాక | ఆ | ##కులు | ప | ##ట్టు | ##కు | ##న్న | ##ట్లు
+2,Chethulu kaalaka aakulu pattukunnatlu,XLM-R,4,9,2.25,7,▁చేతుల | ు | ▁కాల | ాక | ▁ఆ | కులు | ▁పట్ట | ుకున్న | ట్లు
+2,Chethulu kaalaka aakulu pattukunnatlu,NLLB-200,4,10,2.5,7,▁చే | తులు | ▁క | ాలా | క | ▁ఆ | కులు | ▁పట్టు | కున్న | ట్లు
+2,Chethulu kaalaka aakulu pattukunnatlu,mT5,4,9,2.25,9,▁చేత | ులు | ▁కాల | ాక | ▁ఆ | కులు | ▁పట్ట | ుకున్న | ట్లు
+3,Kondanu thavvi elukanu pattinatlu,GPT-4 (cl100k),4,54,13.5,9,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+3,Kondanu thavvi elukanu pattinatlu,GPT-4o (o200k),4,14,3.5,9,కొ | ండ | ను |  త | వ | ్వ | ి |  ఎ | ల | ుక | ను |  పట్ట | ిన | ట్లు
+3,Kondanu thavvi elukanu pattinatlu,mBERT,4,14,3.5,9,క | ##ొండ | ##ను | త | ##వ్ | ##వి | ఎ | ##లు | ##క | ##ను | ప | ##ట్టి | ##న | ##ట్లు
+3,Kondanu thavvi elukanu pattinatlu,XLM-R,4,12,3.0,9,▁ | కొండ | ను | ▁త | వ్వ | ి | ▁ఎ | లు | క | ను | ▁పట్ట | ినట్లు
+3,Kondanu thavvi elukanu pattinatlu,NLLB-200,4,13,3.25,9,▁కొ | ండ | ను | ▁త | వ్ | వి | ▁ఎ | లు | క | ను | ▁ప | ట్టిన | ట్లు
+3,Kondanu thavvi elukanu pattinatlu,mT5,4,12,3.0,12,▁ | కొండ | ను | ▁త | వ్వ | ి | ▁ఎ | లు | క | ను | ▁పట్ట | ినట్లు
+4,Notlo pacchi velakkaaya paddatlu,GPT-4 (cl100k),4,54,13.5,10,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+4,Notlo pacchi velakkaaya paddatlu,GPT-4o (o200k),4,12,3.0,10,న | ోట | ్లో |  ప | చ్చ | ి |  వెల | క్క | ాయ |  ప | డ్డ | ట్లు
+4,Notlo pacchi velakkaaya paddatlu,mBERT,4,16,4.0,11,న | ##ో | ##ట్ల | ##ో | ప | ##చ్చి | వ | ##ె | ##ల | ##క్క | ##ా | ##య | ప | ##డ్ | ##డ | ##ట్లు
+4,Notlo pacchi velakkaaya paddatlu,XLM-R,4,11,2.75,10,▁నోట్ | లో | ▁ప | చ్చి | ▁వె | ల | క్ | కాయ | ▁ | పడ్డ | ట్లు
+4,Notlo pacchi velakkaaya paddatlu,NLLB-200,4,12,3.0,10,▁నో | ట్లో | ▁ప | చ్చి | ▁వె | ల | క్క | ా | య | ▁ప | డ్డ | ట్లు
+4,Notlo pacchi velakkaaya paddatlu,mT5,4,11,2.75,12,▁నో | ట్లో | ▁ప | చ్చి | ▁వె | ల | క్క | ాయ | ▁ | పడ్డ | ట్లు
+5,Pilliki chelagaatam elukaku praana-sankatam,GPT-4 (cl100k),4,62,15.5,6,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+5,Pilliki chelagaatam elukaku praana-sankatam,GPT-4o (o200k),4,17,4.25,6,ప | ిల్ల | ికి |  చ | ెల | గ | ాట | ం |  ఎ | ల | ుక | కు |  ప్ర | ాణ | స | ంక | టం
+5,Pilliki chelagaatam elukaku praana-sankatam,mBERT,4,20,5.0,7,పి | ##ల్లి | ##కి | చ | ##ె | ##ల | ##గా | ##టం | ఎ | ##లు | ##క | ##కు | ప | ##్ర | ##ా | ##ణ | ##స | ##ం | ##క | ##టం
+5,Pilliki chelagaatam elukaku praana-sankatam,XLM-R,4,15,3.75,8,▁ | పిల్ల | ికి | ▁చె | ల | గా | టం | ▁ఎ | లు | క | కు | ▁ప్రాణ | సం | క | టం
+5,Pilliki chelagaatam elukaku praana-sankatam,NLLB-200,4,16,4.0,8,▁పి | ల్లి | కి | ▁చె | ల | గా | టం | ▁ఎ | లు | క | కు | ▁ప్రా | ణ | సం | క | టం
+5,Pilliki chelagaatam elukaku praana-sankatam,mT5,4,14,3.5,8,▁పిల్ల | ికి | ▁చె | ల | గా | టం | ▁ఎ | లు | క | కు | ▁ప్రాణ | సం | క | టం
+6,Kanche chenu mesinatlu,GPT-4 (cl100k),3,34,11.33,7,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+6,Kanche chenu mesinatlu,GPT-4o (o200k),3,10,3.33,7,క | ంచ | ే |  చ | ే | ను |  మ | ేస | ిన | ట్లు
+6,Kanche chenu mesinatlu,mBERT,3,9,3.0,10,క | ##ంచే | చ | ##ే | ##ను | మ | ##ే | ##సిన | ##ట్లు
+6,Kanche chenu mesinatlu,XLM-R,3,7,2.33,11,▁కం | చే | ▁చే | ను | ▁మే | స | ినట్లు
+6,Kanche chenu mesinatlu,NLLB-200,3,7,2.33,11,▁క | ంచే | ▁చే | ను | ▁మే | సిన | ట్లు
+6,Kanche chenu mesinatlu,mT5,3,7,2.33,11,▁క | ంచే | ▁చే | ను | ▁మ | ేసిన | ట్లు
+7,Agniki aajyam posinatlu,GPT-4 (cl100k),3,42,14.0,6,� | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+7,Agniki aajyam posinatlu,GPT-4o (o200k),3,11,3.67,6,అ | గ | ్న | ికి |  ఆ | జ | ్యం |  పో | స | ిన | ట్లు
+7,Agniki aajyam posinatlu,mBERT,3,10,3.33,6,అ | ##గ్ | ##నికి | ఆ | ##జ్ | ##యం | ప | ##ో | ##సిన | ##ట్లు
+7,Agniki aajyam posinatlu,XLM-R,3,8,2.67,6,▁అగ్ని | కి | ▁ఆ | జ్ | యం | ▁పో | స | ినట్లు
+7,Agniki aajyam posinatlu,NLLB-200,3,9,3.0,6,▁అ | గ్ | నికి | ▁ఆ | జ | ్యం | ▁పో | సిన | ట్లు
+7,Agniki aajyam posinatlu,mT5,3,9,3.0,6,▁అ | గ్ | నికి | ▁ఆ | జ్ | యం | ▁పో | సిన | ట్లు
+8,Doorapu kondalu nunupu,GPT-4 (cl100k),3,34,11.33,5,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | �
+8,Doorapu kondalu nunupu,GPT-4o (o200k),3,10,3.33,5,ద | ూర | పు |  కొ | ండ | లు |  న | ున | ుప | ు
+8,Doorapu kondalu nunupu,mBERT,3,10,3.33,4,ద | ##ూ | ##ర | ##పు | క | ##ొండ | ##లు | ను | ##ను | ##పు
+8,Doorapu kondalu nunupu,XLM-R,3,8,2.67,6,▁దూర | పు | ▁ | కొండ | లు | ▁ను | ను | పు
+8,Doorapu kondalu nunupu,NLLB-200,3,9,3.0,7,▁దూ | ర | పు | ▁కొ | ండ | లు | ▁ను | ను | పు
+8,Doorapu kondalu nunupu,mT5,3,9,3.0,7,▁ | దూర | పు | ▁ | కొండ | లు | ▁ను | ను | పు
+9,Goruchuttupai rokati potu,GPT-4 (cl100k),3,42,14.0,10,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | �
+9,Goruchuttupai rokati potu,GPT-4o (o200k),3,14,4.67,10,గ | ో | ర | ుచ | ుట్ట | ుప | ై |  ర | ో | క | టి |  పో | ట | ు
+9,Goruchuttupai rokati potu,mBERT,3,13,4.33,10,గ | ##ో | ##రు | ##చు | ##ట్టు | ##పై | ర | ##ో | ##క | ##టి | ప | ##ో | ##టు
+9,Goruchuttupai rokati potu,XLM-R,3,10,3.33,10,▁గో | రు | చు | ట్టు | పై | ▁రో | క | టి | ▁పో | టు
+9,Goruchuttupai rokati potu,NLLB-200,3,10,3.33,11,▁గో | రు | చు | ట్టు | పై | ▁రో | క | టి | ▁పో | టు
+9,Goruchuttupai rokati potu,mT5,3,10,3.33,9,▁గో | రు | చు | ట్టు | పై | ▁రో | క | టి | ▁పో | టు
+10,Aakaasaaniki nicchena veyadam,GPT-4 (cl100k),3,42,14.0,8,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+10,Aakaasaaniki nicchena veyadam,GPT-4o (o200k),3,10,3.33,8,ఆ | కాశ | ానికి |  న | ిచ | ్చ | ెన |  వే� | � | డం
+10,Aakaasaaniki nicchena veyadam,mBERT,3,15,5.0,9,ఆ | ##క | ##ా | ##శ | ##ానికి | న | ##ి | ##చ్ | ##చ | ##ె | ##న | వ | ##ే | ##య | ##డం
+10,Aakaasaaniki nicchena veyadam,XLM-R,3,10,3.33,9,▁ఆ | కా | శ | ానికి | ▁ని | చ్చ | ె | న | ▁వేయ | డం
+10,Aakaasaaniki nicchena veyadam,NLLB-200,3,9,3.0,8,▁ఆ | కాశ | ానికి | ▁ని | చ్చ | ె | న | ▁వేయ | డం
+10,Aakaasaaniki nicchena veyadam,mT5,3,9,3.0,10,▁ఆ | కాశ | ానికి | ▁ని | చ్చ | ె | న | ▁వే | యడం
+11,Kukka thoka pattukuni Godari eedinatlu,GPT-4 (cl100k),5,62,12.4,11,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+11,Kukka thoka pattukuni Godari eedinatlu,GPT-4o (o200k),5,14,2.8,10,క | ుక | ్క |  తో | క |  పట్ట | ుకుని |  గ | ోద | ారి |  ఈ | ద | ిన | ట్లు
+11,Kukka thoka pattukuni Godari eedinatlu,mBERT,5,15,3.0,10,కు | ##క్క | తో | ##క | ప | ##ట్టు | ##కుని | గ | ##ో | ##ద | ##ారి | ఈ | ##ది | ##న | ##ట్లు
+11,Kukka thoka pattukuni Godari eedinatlu,XLM-R,5,12,2.4,10,▁కు | క్క | ▁తో | క | ▁పట్ట | ుకుని | ▁గో | దా | రి | ▁ఈ | ద | ినట్లు
+11,Kukka thoka pattukuni Godari eedinatlu,NLLB-200,5,12,2.4,12,▁కుక్క | ▁తో | క | ▁పట్టు | కుని | ▁గో | ద | ారి | ▁ఈ | ది | న | ట్లు
+11,Kukka thoka pattukuni Godari eedinatlu,mT5,5,12,2.4,12,▁కు | క్క | ▁తో | క | ▁పట్ట | ుకుని | ▁గో | దా | రి | ▁ఈ | ద | ినట్లు
+12,Thaati chettu kinda paalu thaaginatlu,GPT-4 (cl100k),5,54,10.8,9,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+12,Thaati chettu kinda paalu thaaginatlu,GPT-4o (o200k),5,12,2.4,9,త | ాటి |  చె | ట్టు |  క | ింద |  ప | ాలు |  త | ాగ | ిన | ట్లు
+12,Thaati chettu kinda paalu thaaginatlu,mBERT,5,14,2.8,10,త | ##ాటి | చ | ##ెట్ | ##టు | కి | ##ంద | ప | ##ాలు | త | ##ా | ##గి | ##న | ##ట్లు
+12,Thaati chettu kinda paalu thaaginatlu,XLM-R,5,9,1.8,10,▁తా | టి | ▁చె | ట్టు | ▁కింద | ▁ | పాలు | ▁తాగ | ినట్లు
+12,Thaati chettu kinda paalu thaaginatlu,NLLB-200,5,10,2.0,10,▁తా | టి | ▁చె | ట్టు | ▁కింద | ▁ప | ాలు | ▁తా | గిన | ట్లు
+12,Thaati chettu kinda paalu thaaginatlu,mT5,5,11,2.2,11,▁తా | టి | ▁చె | ట్టు | ▁ | కింద | ▁ప | ాలు | ▁తా | గ | ినట్లు
+13,Atyaashe praana-sankatam,GPT-4 (cl100k),2,34,17.0,7,� | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+13,Atyaashe praana-sankatam,GPT-4o (o200k),2,9,4.5,8,అ | త్య | ాశ | ే |  ప్ర | ాణ | స | ంక | టం
+13,Atyaashe praana-sankatam,mBERT,2,13,6.5,9,అ | ##త్య | ##ా | ##శ | ##ే | ప | ##్ర | ##ా | ##ణ | ##స | ##ం | ##క | ##టం
+13,Atyaashe praana-sankatam,XLM-R,2,9,4.5,10,▁అ | త | ్యా | శ | ే | ▁ప్రాణ | సం | క | టం
+13,Atyaashe praana-sankatam,NLLB-200,2,9,4.5,9,▁అత | ్యా | శ | ే | ▁ప్రా | ణ | సం | క | టం
+13,Atyaashe praana-sankatam,mT5,2,8,4.0,9,▁అ | త్యా | శ | ే | ▁ప్రాణ | సం | క | టం
+14,Andani draaksha pullana,GPT-4 (cl100k),3,36,12.0,7,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | �
+14,Andani draaksha pullana,GPT-4o (o200k),3,10,3.33,7,అ | ంద | ని |  ద | ్ర | ాక్ష |  ప | ుల | ్ల | న
+14,Andani draaksha pullana,mBERT,3,13,4.33,8,అ | ##ంద | ##ని | ద | ##్ర | ##ాక | ##్ | ##ష | ప | ##ుల | ##్ | ##ల | ##న
+14,Andani draaksha pullana,XLM-R,3,8,2.67,9,▁అంద | ని | ▁ద | ్రా | క్ష | ▁పు | ల్ల | న
+14,Andani draaksha pullana,NLLB-200,3,8,2.67,8,▁అంద | ని | ▁ద | ్రా | క్ష | ▁పు | ల్ల | న
+14,Andani draaksha pullana,mT5,3,8,2.67,7,▁అంద | ని | ▁ | ద్రా | క్ష | ▁పు | ల్ల | న
+15,Adavilo kaasina vennela,GPT-4 (cl100k),3,36,12.0,9,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | �
+15,Adavilo kaasina vennela,GPT-4o (o200k),3,10,3.33,9,అ | డ | వ | ిలో |  క | ాస | ిన |  వె | న్న | ెల
+15,Adavilo kaasina vennela,mBERT,3,13,4.33,9,అ | ##డ | ##వి | ##లో | క | ##ాస | ##ి | ##న | వ | ##ెన్ | ##న | ##ె | ##ల
+15,Adavilo kaasina vennela,XLM-R,3,9,3.0,11,▁అడ | వి | లో | ▁కా | సిన | ▁ | వెన్ | నె | ల
+15,Adavilo kaasina vennela,NLLB-200,3,9,3.0,10,▁అడ | వి | లో | ▁కా | సిన | ▁వె | న్న | ె | ల
+15,Adavilo kaasina vennela,mT5,3,8,2.67,11,▁అడ | వి | లో | ▁కా | సిన | ▁వె | న్నె | ల
+16,Pundu meeda kaaram challinatlu,GPT-4 (cl100k),4,44,11.0,10,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+16,Pundu meeda kaaram challinatlu,GPT-4o (o200k),4,10,2.5,10,ప | ుం� | �ు |  మీద |  క | ారం |  చ | ల్ల | ిన | ట్లు
+16,Pundu meeda kaaram challinatlu,mBERT,4,11,2.75,13,ప | ##ు | ##ం | ##డు | మీద | క | ##ారం | చ | ##ల్లి | ##న | ##ట్లు
+16,Pundu meeda kaaram challinatlu,XLM-R,4,7,1.75,12,▁పు | ండు | ▁మీద | ▁ | కారం | ▁చల్ల | ినట్లు
+16,Pundu meeda kaaram challinatlu,NLLB-200,4,9,2.25,12,▁పు | ండు | ▁మీద | ▁క | ారం | ▁చ | ల్లి | న | ట్లు
+16,Pundu meeda kaaram challinatlu,mT5,4,9,2.25,13,▁పు | ండు | ▁ | మీద | ▁ | కారం | ▁చ | ల్ల | ినట్లు
+17,Deepam undagaane illu chakkabettukovaali,GPT-4 (cl100k),4,64,16.0,11,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+17,Deepam undagaane illu chakkabettukovaali,GPT-4o (o200k),4,15,3.75,10,ద | ీప | ం |  ఉండ | గ | ానే |  ఇ | ల | ్లు |  చ | క్క | బ | ెట్ట | ుకోవ | ాలి
+17,Deepam undagaane illu chakkabettukovaali,mBERT,4,20,5.0,13,ద | ##ీ | ##పం | ఉ | ##ం | ##డ | ##గా | ##నే | ఇ | ##ల్ | ##లు | చ | ##క్క | ##బ | ##ెట్ | ##టు | ##క | ##ో | ##వ | ##ాలి
+17,Deepam undagaane illu chakkabettukovaali,XLM-R,4,8,2.0,11,▁దీప | ం | ▁ఉండ | గానే | ▁ఇల్లు | ▁చక్క | బెట్ట | ుకోవాలి
+17,Deepam undagaane illu chakkabettukovaali,NLLB-200,4,10,2.5,11,▁దీ | పం | ▁ఉండ | గానే | ▁ఇ | ల్లు | ▁చక్క | బె | ట్టు | కోవాలి
+17,Deepam undagaane illu chakkabettukovaali,mT5,4,10,2.5,12,▁దీ | పం | ▁ఉండ | గానే | ▁ఇ | ల్లు | ▁చ | క్క | బెట్ట | ుకోవాలి
+18,Ooranthaa chuttaalu utti kattenduku thaavu ledu,GPT-4 (cl100k),6,72,12.0,14,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | �
+18,Ooranthaa chuttaalu utti kattenduku thaavu ledu,GPT-4o (o200k),6,17,2.83,13,� | � | ర | ంత | ా |  చ | ుట్ట | ాలు |  ఉ | ట్టి |  క | ట్ట | ేందుకు |  త | ావ | ు |  లేదు
+18,Ooranthaa chuttaalu utti kattenduku thaavu ledu,mBERT,6,17,2.83,15,ఊ | ##రం | ##తా | చ | ##ు | ##ట్ | ##టా | ##లు | ఉ | ##ట్టి | క | ##ట్ | ##టే | ##ందుకు | త | ##ావు | లేదు
+18,Ooranthaa chuttaalu utti kattenduku thaavu ledu,XLM-R,6,11,1.83,17,▁ఊర | ంతా | ▁చుట్ట | ాలు | ▁ఉ | ట్టి | ▁కట్ట | ేందుకు | ▁తా | వు | ▁లేదు
+18,Ooranthaa chuttaalu utti kattenduku thaavu ledu,NLLB-200,6,13,2.17,16,▁ఊ | ర | ంతా | ▁చుట్ట | ాలు | ▁ఉ | ట్టి | ▁క | ట్ట | ేందుకు | ▁తా | వు | ▁లేదు
+18,Ooranthaa chuttaalu utti kattenduku thaavu ledu,mT5,6,12,2.0,18,▁ఊ | రం | తా | ▁చుట్ట | ాలు | ▁ఉ | ట్టి | ▁కట్ట | ేందుకు | ▁తా | వు | ▁లేదు
+19,Guddi kante mella melu,GPT-4 (cl100k),4,38,9.5,8,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | �
+19,Guddi kante mella melu,GPT-4o (o200k),4,12,3.0,8,గ | ుడ | ్డ | ి |  క | ంటే |  మ | ెల | ్ల |  మ | ే | లు
+19,Guddi kante mella melu,mBERT,4,11,2.75,9,గ | ##ు | ##డ్ | ##డి | కంటే | మ | ##ెల్ | ##ల | మ | ##ే | ##లు
+19,Guddi kante mella melu,XLM-R,4,7,1.75,10,▁గుడ్ | డి | ▁కంటే | ▁మె | ల్ల | ▁మే | లు
+19,Guddi kante mella melu,NLLB-200,4,8,2.0,9,▁గు | డ్ | డి | ▁కంటే | ▁మె | ల్ల | ▁మే | లు
+19,Guddi kante mella melu,mT5,4,9,2.25,10,▁గు | డ్ | డి | ▁క | ంటే | ▁మ | ెల్ల | ▁మే | లు
+20,Chankalo pillanu pettukuni ooranthaa vethikinatlu,GPT-4 (cl100k),5,76,15.2,13,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+20,Chankalo pillanu pettukuni ooranthaa vethikinatlu,GPT-4o (o200k),5,16,3.2,13,చ | ంక | లో |  పిల్ల | ను |  పెట్ట | ుకుని |  ఊ | ర | ంత | ా |  వె | త | ిక | ిన | ట్లు
+20,Chankalo pillanu pettukuni ooranthaa vethikinatlu,mBERT,5,20,4.0,14,చ | ##ం | ##క | ##లో | పి | ##ల్ | ##లను | ప | ##ెట్ | ##టు | ##కుని | ఊ | ##రం | ##తా | వ | ##ె | ##తి | ##కి | ##న | ##ట్లు
+20,Chankalo pillanu pettukuni ooranthaa vethikinatlu,XLM-R,5,13,2.6,14,▁చ | ంక | లో | ▁ | పిల్ల | ను | ▁పెట్ట | ుకుని | ▁ఊర | ంతా | ▁వె | తిక | ినట్లు
+20,Chankalo pillanu pettukuni ooranthaa vethikinatlu,NLLB-200,5,15,3.0,14,▁చ | ంక | లో | ▁పి | ల్ | లను | ▁పెట్టు | కుని | ▁ఊ | ర | ంతా | ▁వె | తికి | న | ట్లు
+20,Chankalo pillanu pettukuni ooranthaa vethikinatlu,mT5,5,13,2.6,14,▁చ | ంక | లో | ▁పిల్ల | ను | ▁పెట్ట | ుకుని | ▁ఊ | రం | తా | ▁వె | తిక | ినట్లు
+21,Oka oralo rendu katthulu imadavu,GPT-4 (cl100k),5,46,9.2,9,� | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+21,Oka oralo rendu katthulu imadavu,GPT-4o (o200k),5,15,3.0,8,� | � | క |  ఒ | ర | లో |  రెండు |  క | త్త | ులు |  ఇ | మ | డ | వ | ు
+21,Oka oralo rendu katthulu imadavu,mBERT,5,12,2.4,10,ఒక | ఒ | ##ర | ##లో | రెండు | క | ##త్ | ##తులు | ఇ | ##మ | ##డ | ##వు
+21,Oka oralo rendu katthulu imadavu,XLM-R,5,12,2.4,11,▁ఒక | ▁ఒ | ర | లో | ▁రెండు | ▁క | త్తు | లు | ▁ఇ | మ | డ | వు
+21,Oka oralo rendu katthulu imadavu,NLLB-200,5,12,2.4,10,▁ఒక | ▁ఒ | ర | లో | ▁రెండు | ▁క | త్ | తులు | ▁ఇ | మ | డ | వు
+21,Oka oralo rendu katthulu imadavu,mT5,5,13,2.6,14,▁ఒక | ▁ఒ | ర | లో | ▁రెండ | ు | ▁క | త్తు | లు | ▁ఇ | మ | డ | వు
+22,Asale ledante aaru mooralu pegu bayataku vacchindi,GPT-4 (cl100k),7,68,9.71,10,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+22,Asale ledante aaru mooralu pegu bayataku vacchindi,GPT-4o (o200k),7,18,2.57,10,అ | స | ల | ే |  లేద | ంటే |  ఆ | రు |  మ | ూర | ల |  ప | ే� | � | ు |  బయట | కు |  వచ్చింది
+22,Asale ledante aaru mooralu pegu bayataku vacchindi,mBERT,7,23,3.29,14,అ | ##స | ##ల | ##ే | ల | ##ే | ##దం | ##టే | ఆ | ##రు | మ | ##ూ | ##ర | ##ల | ప | ##ే | ##గు | బ | ##య | ##ట | ##కు | వ | ##చ్చింది
+22,Asale ledante aaru mooralu pegu bayataku vacchindi,XLM-R,7,12,1.71,15,▁అస | లే | ▁లేద | ంటే | ▁ఆరు | ▁మూ | ర | ల | ▁పే | గు | ▁బయటకు | ▁వచ్చింది
+22,Asale ledante aaru mooralu pegu bayataku vacchindi,NLLB-200,7,13,1.86,15,▁అస | లే | ▁లే | ద | ంటే | ▁ఆరు | ▁మూ | ర | ల | ▁పే | గు | ▁బయటకు | ▁వచ్చింది
+22,Asale ledante aaru mooralu pegu bayataku vacchindi,mT5,7,16,2.29,15,▁అస | లే | ▁ | లేద | ంటే | ▁ఆ | రు | ▁మూ | ర | ల | ▁పే | గు | ▁బయ | టకు | ▁వచ్చింద | ి
+23,Aadaleka maddela odu annatlu,GPT-4 (cl100k),4,44,11.0,9,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+23,Aadaleka maddela odu annatlu,GPT-4o (o200k),4,11,2.75,9,ఆ | డ | ల | ేక |  మ | ద్ద | ెల |  ఓ | డు |  అన్న | ట్లు
+23,Aadaleka maddela odu annatlu,mBERT,4,14,3.5,13,ఆ | ##డ | ##ల | ##ేక | మ | ##ద్ | ##ద | ##ె | ##ల | ఓ | ##డు | అ | ##న్న | ##ట్లు
+23,Aadaleka maddela odu annatlu,XLM-R,4,10,2.5,12,▁ఆడ | లేక | ▁మ | ద్ద | ె | ల | ▁ఓ | డు | ▁అన్న | ట్లు
+23,Aadaleka maddela odu annatlu,NLLB-200,4,10,2.5,13,▁ఆడ | లే | క | ▁మద్ద | ె | ల | ▁ఓ | డు | ▁అన్న | ట్లు
+23,Aadaleka maddela odu annatlu,mT5,4,9,2.25,12,▁ఆడ | లేక | ▁మ | ద్ద | ెల | ▁ఓ | డు | ▁అ | న్నట్లు
+24,Gorutho poyedaaniki goddali daaka thecchukunnatlu,GPT-4 (cl100k),5,84,16.8,16,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+24,Gorutho poyedaaniki goddali daaka thecchukunnatlu,GPT-4o (o200k),5,18,3.6,16,గ | ో | ర | ుతో |  పో | య | ేద | ానికి |  గొ | డ్డ | లి |  ద | ాక | ా |  తె | చ్చ | ుకున్న | ట్లు
+24,Gorutho poyedaaniki goddali daaka thecchukunnatlu,mBERT,5,25,5.0,17,గ | ##ో | ##రు | ##తో | ప | ##ో | ##య | ##ే | ##ద | ##ానికి | గ | ##ొ | ##డ్ | ##డ | ##లి | ద | ##ాక | ##ా | త | ##ె | ##చ్ | ##చు | ##కు | ##న్న | ##ట్లు
+24,Gorutho poyedaaniki goddali daaka thecchukunnatlu,XLM-R,5,16,3.2,19,▁గో | రు | తో | ▁ | పోయే | ద | ానికి | ▁గొ | డ్ | డ | లి | ▁ | దాకా | ▁తెచ్చ | ుకున్న | ట్లు
+24,Gorutho poyedaaniki goddali daaka thecchukunnatlu,NLLB-200,5,16,3.2,19,▁గో | రు | తో | ▁పో | యే | ద | ానికి | ▁గొ | డ్డ | లి | ▁దా | కా | ▁తె | చ్చు | కున్న | ట్లు
+24,Gorutho poyedaaniki goddali daaka thecchukunnatlu,mT5,5,15,3.0,19,▁గో | రు | తో | ▁ | పోయే | ద | ానికి | ▁గొ | డ్డ | లి | ▁దా | కా | ▁తెచ్చ | ుకున్న | ట్లు
+25,Gurivinda ginja thana nalupu eraganatlu,GPT-4 (cl100k),5,54,10.8,12,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+25,Gurivinda ginja thana nalupu eraganatlu,GPT-4o (o200k),5,17,3.4,12,గ | ుర | ివ | ింద |  గ | ిం� | � |  తన |  న | ల | ుప | ు |  ఎ | ర | గ | న | ట్లు
+25,Gurivinda ginja thana nalupu eraganatlu,mBERT,5,18,3.6,13,గ | ##ు | ##రి | ##వి | ##ంద | గ | ##ి | ##ం | ##జ | తన | న | ##లు | ##పు | ఎ | ##ర | ##గ | ##న | ##ట్లు
+25,Gurivinda ginja thana nalupu eraganatlu,XLM-R,5,15,3.0,13,▁గురి | వి | ంద | ▁ | గి | ంజ | ▁తన | ▁ | నలు | పు | ▁ఎ | ర | గ | న | ట్లు
+25,Gurivinda ginja thana nalupu eraganatlu,NLLB-200,5,14,2.8,13,▁గు | రి | వి | ంద | ▁గి | ం | జ | ▁తన | ▁న | లుపు | ▁ఎ | రగ | న | ట్లు
+25,Gurivinda ginja thana nalupu eraganatlu,mT5,5,13,2.6,14,▁గుర | ివి | ంద | ▁ | గి | ంజ | ▁తన | ▁న | లుపు | ▁ఎ | రగ | న | ట్లు
+26,Kothiki kobbarikaaya dorikinatlu,GPT-4 (cl100k),3,54,18.0,10,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+26,Kothiki kobbarikaaya dorikinatlu,GPT-4o (o200k),3,12,4.0,9,క | ోత | ికి |  కొ | బ్బ | రిక | ాయ |  ద | ొ | రిక | ిన | ట్లు
+26,Kothiki kobbarikaaya dorikinatlu,mBERT,3,16,5.33,14,క | ##ో | ##తి | ##కి | క | ##ొ | ##బ్ | ##బ | ##రికా | ##య | ద | ##ొ | ##రి | ##కి | ##న | ##ట్లు
+26,Kothiki kobbarikaaya dorikinatlu,XLM-R,3,9,3.0,13,▁కో | తికి | ▁కొ | బ్బ | రి | కాయ | ▁దొరికి | న | ట్లు
+26,Kothiki kobbarikaaya dorikinatlu,NLLB-200,3,10,3.33,14,▁కో | తికి | ▁కొ | బ్బ | రికా | య | ▁దొ | రికి | న | ట్లు
+26,Kothiki kobbarikaaya dorikinatlu,mT5,3,9,3.0,15,▁కో | తికి | ▁కొ | బ్బ | రికా | య | ▁దొర | ిక | ినట్లు
+27,Deyyaalu vedaalu vallinchinatlu,GPT-4 (cl100k),3,54,18.0,7,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+27,Deyyaalu vedaalu vallinchinatlu,GPT-4o (o200k),3,10,3.33,7,ద | ె | య్య | ాలు |  వ | ేద | ాలు |  వల్ల | ించిన | ట్లు
+27,Deyyaalu vedaalu vallinchinatlu,mBERT,3,11,3.67,8,ద | ##ె | ##య్య | ##ాలు | వ | ##ే | ##ద | ##ాలు | వల్ల | ##ించిన | ##ట్లు
+27,Deyyaalu vedaalu vallinchinatlu,XLM-R,3,10,3.33,10,▁ద | ె | య్య | ాలు | ▁ | వేద | ాలు | ▁వల్ల | ించిన | ట్లు
+27,Deyyaalu vedaalu vallinchinatlu,NLLB-200,3,9,3.0,9,▁దె | య్య | ాలు | ▁వే | ద | ాలు | ▁వల్ల | ించిన | ట్లు
+27,Deyyaalu vedaalu vallinchinatlu,mT5,3,9,3.0,10,▁దె | య్య | ాలు | ▁వేద | ాలు | ▁ | వల్ల | ించిన | ట్లు
+28,Eddu pundu kaakiki muddaa,GPT-4 (cl100k),4,44,11.0,13,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | �
+28,Eddu pundu kaakiki muddaa,GPT-4o (o200k),4,12,3.0,13,ఎ | ద్ద | ు |  ప | ుం� | �ు |  కాక | ికి |  మ | ుద | ్ద | ా
+28,Eddu pundu kaakiki muddaa,mBERT,4,16,4.0,17,ఎ | ##ద్ | ##దు | ప | ##ు | ##ం | ##డు | క | ##ాక | ##ిక | ##ి | మ | ##ు | ##ద్ | ##ద | ##ా
+28,Eddu pundu kaakiki muddaa,XLM-R,4,10,2.5,18,▁ఎ | ద్ద | ు | ▁పు | ండు | ▁కాక | ికి | ▁ము | ద్ద | ా
+28,Eddu pundu kaakiki muddaa,NLLB-200,4,9,2.25,16,▁ఎ | ద్దు | ▁పు | ండు | ▁కా | కి | కి | ▁ము | ద్దా
+28,Eddu pundu kaakiki muddaa,mT5,4,10,2.5,18,▁ఎ | ద్దు | ▁పు | ండు | ▁ | కాక | ికి | ▁ము | ద్ద | ా
+29,Neeru pallamerugu nijam devuderugu,GPT-4 (cl100k),4,56,14.0,12,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+29,Neeru pallamerugu nijam devuderugu,GPT-4o (o200k),4,14,3.5,12,నీ | రు |  ప | ల్ల | మె | ర | ుగు |  నిజ | ం |  దేవ | ుడ | ె | ర | ుగు
+29,Neeru pallamerugu nijam devuderugu,mBERT,4,19,4.75,13,నీరు | ప | ##ల్ | ##ల | ##మ | ##ె | ##రు | ##గు | న | ##ి | ##జ | ##ం | ద | ##ే | ##వు | ##డ | ##ె | ##రు | ##గు
+29,Neeru pallamerugu nijam devuderugu,XLM-R,4,10,2.5,15,▁నీరు | ▁ప | ల్ల | మె | రుగు | ▁నిజం | ▁దేవ | ు | డె | రుగు
+29,Neeru pallamerugu nijam devuderugu,NLLB-200,4,10,2.5,15,▁నీ | రు | ▁ప | ల్ల | మె | రుగు | ▁నిజం | ▁దేవు | డె | రుగు
+29,Neeru pallamerugu nijam devuderugu,mT5,4,11,2.75,17,▁నీ | రు | ▁ప | ల్ల | మె | రుగు | ▁నిజ | ం | ▁దేవ | ుడ | ెరుగు
+30,Noru manchidaithe ooru manchidavuthundi,GPT-4 (cl100k),4,54,13.5,12,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+30,Noru manchidaithe ooru manchidavuthundi,GPT-4o (o200k),4,13,3.25,12,న | ో | రు |  మంచ | ిద | ైత | ే |  ఊ | రు |  మంచ | ిద | వ | ుతుంది
+30,Noru manchidaithe ooru manchidavuthundi,mBERT,4,13,3.25,14,న | ##ో | ##రు | మంచి | ##ద | ##ై | ##తే | ఊ | ##రు | మంచి | ##ద | ##వు | ##తుంది
+30,Noru manchidaithe ooru manchidavuthundi,XLM-R,4,11,2.75,12,▁నో | రు | ▁మంచి | ద | ైతే | ▁ఊ | రు | ▁మంచి | ద | వ | ుతుంది
+30,Noru manchidaithe ooru manchidavuthundi,NLLB-200,4,12,3.0,13,▁నో | రు | ▁మంచి | ద | ై | తే | ▁ఊ | రు | ▁మంచి | ద | వు | తుంది
+30,Noru manchidaithe ooru manchidavuthundi,mT5,4,12,3.0,15,▁నో | రు | ▁ | మంచి | ద | ైతే | ▁ఊ | రు | ▁ | మంచి | ద | వుతుంది
+31,Mullunu mulluthone theeyaali,GPT-4 (cl100k),3,48,16.0,10,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | �
+31,Mullunu mulluthone theeyaali,GPT-4o (o200k),3,12,4.0,8,మ | ుల | ్ల | ును |  మ | ుల | ్ల | ుతో | నే |  త | ీయ | ాలి
+31,Mullunu mulluthone theeyaali,mBERT,3,15,5.0,11,మ | ##ుల | ##్ | ##లు | ##ను | మ | ##ుల | ##్ | ##లు | ##తో | ##నే | త | ##ీ | ##యా | ##లి
+31,Mullunu mulluthone theeyaali,XLM-R,3,8,2.67,11,▁ము | ల్లు | ను | ▁ము | ల్లు | తోనే | ▁తీయ | ాలి
+31,Mullunu mulluthone theeyaali,NLLB-200,3,10,3.33,11,▁ము | ల్లు | ను | ▁ము | ల్లు | తో | నే | ▁తీ | య | ాలి
+31,Mullunu mulluthone theeyaali,mT5,3,9,3.0,12,▁ము | ల్లు | ను | ▁ము | ల్లు | తోనే | ▁ | తీయ | ాలి
+32,Boodidalo posina panneeru,GPT-4 (cl100k),3,38,12.67,10,� | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | �
+32,Boodidalo posina panneeru,GPT-4o (o200k),3,11,3.67,9,బ | ూడ | ిద | లో |  పో | స | ిన |  ప | న్న | ీ | రు
+32,Boodidalo posina panneeru,mBERT,3,11,3.67,11,బ | ##ూ | ##డి | ##దల | ##ో | ప | ##ో | ##సిన | ప | ##న్న | ##ీరు
+32,Boodidalo posina panneeru,XLM-R,3,10,3.33,12,▁ | బూ | డి | ద | లో | ▁పో | సిన | ▁ప | న్నీ | రు
+32,Boodidalo posina panneeru,NLLB-200,3,10,3.33,11,▁బ | ూ | డి | ద | లో | ▁పో | సిన | ▁ప | న్నీ | రు
+32,Boodidalo posina panneeru,mT5,3,9,3.0,11,▁బ | ూడ | ిద | లో | ▁పో | సిన | ▁ప | న్నీ | రు
+33,Chethi chamuru vadaladam,GPT-4 (cl100k),3,28,9.33,8,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+33,Chethi chamuru vadaladam,GPT-4o (o200k),3,10,3.33,8,చ | ేత | ి |  చ | మ | ురు |  వ | ద | ల | డం
+33,Chethi chamuru vadaladam,mBERT,3,9,3.0,8,చ | ##ేత | ##ి | చ | ##ము | ##రు | వ | ##దల | ##డం
+33,Chethi chamuru vadaladam,XLM-R,3,7,2.33,8,▁చేతి | ▁చ | ము | రు | ▁వ | దల | డం
+33,Chethi chamuru vadaladam,NLLB-200,3,8,2.67,8,▁చే | తి | ▁చ | ము | రు | ▁వ | దల | డం
+33,Chethi chamuru vadaladam,mT5,3,8,2.67,8,▁చే | తి | ▁చ | ము | రు | ▁వ | దల | డం
+34,Thala praanam thokaku raavadam,GPT-4 (cl100k),4,36,9.0,10,� | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+34,Thala praanam thokaku raavadam,GPT-4o (o200k),4,10,2.5,10,త | ల |  ప్ర | ాణ | ం |  తో | క | కు |  రావ | డం
+34,Thala praanam thokaku raavadam,mBERT,4,12,3.0,11,త | ##ల | ప | ##్ర | ##ా | ##ణం | తో | ##క | ##కు | ర | ##ా | ##వడం
+34,Thala praanam thokaku raavadam,XLM-R,4,7,1.75,12,▁తల | ▁ప్రాణ | ం | ▁తో | క | కు | ▁రావడం
+34,Thala praanam thokaku raavadam,NLLB-200,4,8,2.0,12,▁తల | ▁ప్రా | ణం | ▁తో | క | కు | ▁రా | వడం
+34,Thala praanam thokaku raavadam,mT5,4,8,2.0,12,▁తల | ▁ప్రాణ | ం | ▁తో | క | కు | ▁రా | వడం
+35,Kantiki reppalaa kaapaadadam,GPT-4 (cl100k),3,40,13.33,13,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | �
+35,Kantiki reppalaa kaapaadadam,GPT-4o (o200k),3,10,3.33,12,క | ంట | ికి |  రె | ప్ప | లా |  క | ాప | ాడ | డం
+35,Kantiki reppalaa kaapaadadam,mBERT,3,14,4.67,16,క | ##ంటి | ##కి | ర | ##ె | ##ప్ | ##ప | ##లా | క | ##ా | ##ప | ##ా | ##డ | ##డం
+35,Kantiki reppalaa kaapaadadam,XLM-R,3,8,2.67,15,▁క | ంటి | కి | ▁రె | ప్ప | లా | ▁కాపాడ | డం
+35,Kantiki reppalaa kaapaadadam,NLLB-200,3,10,3.33,15,▁క | ంటి | కి | ▁రె | ప్ప | లా | ▁కా | పా | డ | డం
+35,Kantiki reppalaa kaapaadadam,mT5,3,7,2.33,15,▁కం | టికి | ▁రె | ప్ప | లా | ▁కాపాడ | డం
+36,Endamaavula venuka parugetthinatlu,GPT-4 (cl100k),3,54,18.0,11,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+36,Endamaavula venuka parugetthinatlu,GPT-4o (o200k),3,13,4.33,9,ఎ | ండ | మ | ావ | ుల |  వె | న | ుక |  పరుగ | ె | త్త | ిన | ట్లు
+36,Endamaavula venuka parugetthinatlu,mBERT,3,16,5.33,11,ఎ | ##ం | ##డ | ##మా | ##వుల | వ | ##ె | ##ను | ##క | ప | ##రు | ##గ | ##ె | ##త్తి | ##న | ##ట్లు
+36,Endamaavula venuka parugetthinatlu,XLM-R,3,9,3.0,10,▁ఎ | ండ | మా | వుల | ▁వెనుక | ▁పర | ుగ | ెత్త | ినట్లు
+36,Endamaavula venuka parugetthinatlu,NLLB-200,3,12,4.0,10,▁ఎ | ండ | మా | వు | ల | ▁వెనుక | ▁ప | రుగ | ె | త్తి | న | ట్లు
+36,Endamaavula venuka parugetthinatlu,mT5,3,10,3.33,11,▁ఎ | ండ | మా | వుల | ▁వె | నుక | ▁ప | రుగ | ెత్త | ినట్లు
+37,Thaataaku chappullaku bhayapadaru,GPT-4 (cl100k),3,44,14.67,11,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | �
+37,Thaataaku chappullaku bhayapadaru,GPT-4o (o200k),3,13,4.33,12,త | ాట | ాకు |  చ | ప్ప | ు� | � | ్ల | కు |  భ | య | పడ | రు
+37,Thaataaku chappullaku bhayapadaru,mBERT,3,15,5.0,12,త | ##ా | ##టా | ##కు | చ | ##ప్ | ##పు | ##ళ | ##్ | ##లకు | భ | ##య | ##ప | ##డ | ##రు
+37,Thaataaku chappullaku bhayapadaru,XLM-R,3,9,3.0,14,▁తా | టా | కు | ▁చ | ప్పు | ళ్ల | కు | ▁భయపడ | రు
+37,Thaataaku chappullaku bhayapadaru,NLLB-200,3,10,3.33,13,▁తా | టా | కు | ▁చ | ప్పు | ళ్ | లకు | ▁భయ | పడ | రు
+37,Thaataaku chappullaku bhayapadaru,mT5,3,11,3.67,13,▁తా | టా | కు | ▁చ | ప్పు | ళ్ల | కు | ▁భ | య | పడ | రు
+38,Chevitivaani mundu shankham oodinatlu,GPT-4 (cl100k),4,54,13.5,11,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+38,Chevitivaani mundu shankham oodinatlu,GPT-4o (o200k),4,15,3.75,11,చ | ె | వ | ిట | ివ | ాని |  ముందు |  శ | ం� | � | ం |  ఊ | ద | ిన | ట్లు
+38,Chevitivaani mundu shankham oodinatlu,mBERT,4,16,4.0,13,చ | ##ె | ##వి | ##టి | ##వ | ##ాన | ##ి | ముందు | శ | ##ం | ##ఖ | ##ం | ఊ | ##ది | ##న | ##ట్లు
+38,Chevitivaani mundu shankham oodinatlu,XLM-R,4,13,3.25,15,▁చె | వి | టి | వా | ని | ▁ముందు | ▁శ | ం | ఖ | ం | ▁ఊ | ద | ినట్లు
+38,Chevitivaani mundu shankham oodinatlu,NLLB-200,4,14,3.5,16,▁చె | వి | టి | వ | ాని | ▁ముందు | ▁శ | ం | ఖ | ం | ▁ఊ | ది | న | ట్లు
+38,Chevitivaani mundu shankham oodinatlu,mT5,4,12,3.0,16,▁చె | వి | టివ | ాని | ▁ముందు | ▁ | శం | ఖ | ం | ▁ఊ | ద | ినట్లు
+39,Nippulenede pogaraadu,GPT-4 (cl100k),2,38,19.0,10,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | �
+39,Nippulenede pogaraadu,GPT-4o (o200k),2,11,5.5,10,న | ిప | ్ప | ుల | ేన | ిద | ే |  పొ | గ | ర | ాదు
+39,Nippulenede pogaraadu,mBERT,2,13,6.5,10,న | ##ి | ##ప్ | ##పు | ##ల | ##ే | ##ని | ##ద | ##ే | ప | ##ొ | ##గర | ##ాదు
+39,Nippulenede pogaraadu,XLM-R,2,7,3.5,12,▁ని | ప్పు | లేని | దే | ▁పొ | గ | రాదు
+39,Nippulenede pogaraadu,NLLB-200,2,8,4.0,10,▁ని | ప్పు | లేని | దే | ▁పొ | గ | రా | దు
+39,Nippulenede pogaraadu,mT5,2,8,4.0,12,▁ని | ప్పు | లేని | దే | ▁పొ | గ | రా | దు
+40,Attameedi kopam dutthameeda choopinatlu,GPT-4 (cl100k),4,58,14.5,12,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+40,Attameedi kopam dutthameeda choopinatlu,GPT-4o (o200k),4,15,3.75,12,అ | త్త | మీ | ది |  కో | ప | ం |  ద | ుత | ్త | మీ | ద |  చూప | ిన | ట్లు
+40,Attameedi kopam dutthameeda choopinatlu,mBERT,4,17,4.25,14,అ | ##త్తమ | ##ీ | ##ది | క | ##ో | ##పం | ద | ##ు | ##త్తమ | ##ీ | ##ద | చ | ##ూ | ##పి | ##న | ##ట్లు
+40,Attameedi kopam dutthameeda choopinatlu,XLM-R,4,11,2.75,17,▁అ | త్త | మీ | ది | ▁కో | పం | ▁దు | త్త | మీద | ▁చూప | ినట్లు
+40,Attameedi kopam dutthameeda choopinatlu,NLLB-200,4,13,3.25,15,▁అ | త్త | మీ | ది | ▁కో | పం | ▁దు | త్త | మీద | ▁చూ | ప | ిన | ట్లు
+40,Attameedi kopam dutthameeda choopinatlu,mT5,4,12,3.0,17,▁అ | త్త | మీద | ి | ▁కో | పం | ▁ | దు | త్త | మీద | ▁చూప | ినట్లు
+41,Uttiki egaralenamma svargaaniki eguruthundaa,GPT-4 (cl100k),4,74,18.5,18,� | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+41,Uttiki egaralenamma svargaaniki eguruthundaa,GPT-4o (o200k),4,18,4.5,17,ఉ | ట్ట | ికి |  ఎ | గ | ర | ల | ేన | మ్మ |  స్వ | ర్గ | ానికి |  ఎ | గ | ుర | ుత | ుంద | ా
+41,Uttiki egaralenamma svargaaniki eguruthundaa,mBERT,4,21,5.25,20,ఉ | ##ట్టి | ##కి | ఎ | ##గర | ##ల | ##ే | ##న | ##మ్మ | స | ##్ | ##వ | ##ర్ | ##గా | ##నికి | ఎ | ##గు | ##రు | ##తు | ##ంద | ##ా
+41,Uttiki egaralenamma svargaaniki eguruthundaa,XLM-R,4,16,4.0,21,▁ఉ | ట్టి | కి | ▁ఎ | గ | ర | లే | న | మ్మ | ▁స్ | వర్గ | ానికి | ▁ఎ | గురు | తు | ందా
+41,Uttiki egaralenamma svargaaniki eguruthundaa,NLLB-200,4,18,4.5,21,▁ఉ | ట్టి | కి | ▁ఎ | గ | ర | లే | న | మ్మ | ▁స్వ | ర్ | గా | నికి | ▁ఎ | గు | రు | తు | ందా
+41,Uttiki egaralenamma svargaaniki eguruthundaa,mT5,4,15,3.75,22,▁ఉ | ట్టి | కి | ▁ఎ | గర | లే | న | మ్మ | ▁స్ | వర్గ | ానికి | ▁ఎ | గురు | తు | ందా
+42,Kadupu chinchukunte kaallameeda paduthundi,GPT-4 (cl100k),4,62,15.5,11,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+42,Kadupu chinchukunte kaallameeda paduthundi,GPT-4o (o200k),4,15,3.75,11,క | డ | ుప | ు |  చ | ించ | ుకుంట | ే |  క | ాళ | ్ళ | మీ | ద |  పడ | ుతుంది
+42,Kadupu chinchukunte kaallameeda paduthundi,mBERT,4,20,5.0,14,క | ##డు | ##పు | చ | ##ి | ##ం | ##చు | ##కు | ##ం | ##టే | క | ##ా | ##ళ | ##్ | ##ళ | ##మీ | ##ద | ప | ##డు | ##తుంది
+42,Kadupu chinchukunte kaallameeda paduthundi,XLM-R,4,9,2.25,13,▁కడుపు | ▁చి | ంచ | ుకుంటే | ▁కా | ళ్ళ | మీద | ▁పడ | ుతుంది
+42,Kadupu chinchukunte kaallameeda paduthundi,NLLB-200,4,11,2.75,13,▁క | డు | పు | ▁చ | ించు | కుంటే | ▁కా | ళ్ళ | మీద | ▁ప | డుతుంది
+42,Kadupu chinchukunte kaallameeda paduthundi,mT5,4,11,2.75,14,▁ | కడ | ుపు | ▁చ | ించ | ుకుంటే | ▁కా | ళ్ళ | మీద | ▁ప | డుతుంది
+43,Kaalu gaalina pillilaa thiragadam,GPT-4 (cl100k),4,46,11.5,14,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | �
+43,Kaalu gaalina pillilaa thiragadam,GPT-4o (o200k),4,11,2.75,13,క | ాలు |  గ | ాల | ిన |  పిల్ల | ిల | ా |  తిర | గ | డం
+43,Kaalu gaalina pillilaa thiragadam,mBERT,4,13,3.25,16,క | ##ాలు | గా | ##లి | ##న | పి | ##ల్లి | ##లా | త | ##ి | ##ర | ##గ | ##డం
+43,Kaalu gaalina pillilaa thiragadam,XLM-R,4,11,2.75,15,▁ | కాలు | ▁గాలి | న | ▁పి | ల్లి | లా | ▁తి | ర | గ | డం
+43,Kaalu gaalina pillilaa thiragadam,NLLB-200,4,11,2.75,15,▁క | ాలు | ▁గ | ాల | ిన | ▁పి | ల్లి | లా | ▁తి | రగ | డం
+43,Kaalu gaalina pillilaa thiragadam,mT5,4,11,2.75,15,▁ | కాలు | ▁ | గాల | ిన | ▁పిల్ల | ి | లా | ▁తిర | గ | డం
+44,Kappala thakkeda,GPT-4 (cl100k),2,22,11.0,9,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | �
+44,Kappala thakkeda,GPT-4o (o200k),2,6,3.0,9,క | ప్ప | ల |  త | క్క | ెడ
+44,Kappala thakkeda,mBERT,2,8,4.0,12,క | ##ప్ | ##ప | ##ల | త | ##క్క | ##ె | ##డ
+44,Kappala thakkeda,XLM-R,2,7,3.5,13,▁క | ప్ప | ల | ▁త | క్ | కె | డ
+44,Kappala thakkeda,NLLB-200,2,6,3.0,13,▁క | ప్ప | ల | ▁త | క్క | ెడ
+44,Kappala thakkeda,mT5,2,6,3.0,15,▁క | ప్ప | ల | ▁త | క్క | ెడ
+45,Thaamboolaalu iccheshaam ika thannuku chaavandi,GPT-4 (cl100k),5,64,12.8,11,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | �
+45,Thaamboolaalu iccheshaam ika thannuku chaavandi,GPT-4o (o200k),5,15,3.0,11,త | ాం� | � | ూల | ాలు |  ఇచ్చ | ేశ | ాం |  ఇక |  త | న్న | ుకు |  చ | ావ | ండి
+45,Thaamboolaalu iccheshaam ika thannuku chaavandi,mBERT,5,23,4.6,12,త | ##ా | ##ం | ##బ | ##ూ | ##లా | ##లు | ఇ | ##చ్ | ##చే | ##శ | ##ా | ##ం | ఇ | ##క | తన | ##్ | ##ను | ##కు | చ | ##ా | ##వం | ##డి
+45,Thaamboolaalu iccheshaam ika thannuku chaavandi,XLM-R,5,15,3.0,13,▁తా | ం | బూ | ల | ాలు | ▁ఇచ్చే | శా | ం | ▁ఇక | ▁త | న్న | ుకు | ▁చా | వ | ండి
+45,Thaamboolaalu iccheshaam ika thannuku chaavandi,NLLB-200,5,15,3.0,12,▁తా | ంబ | ూ | ల | ాలు | ▁ఇచ్చ | ేశ | ాం | ▁ఇక | ▁త | న్ను | కు | ▁చా | వ | ండి
+45,Thaamboolaalu iccheshaam ika thannuku chaavandi,mT5,5,16,3.2,15,▁తా | ంబ | ూ | లా | లు | ▁ఇచ్చ | ే | శాం | ▁ఇ | క | ▁త | న్ను | కు | ▁చా | వ | ండి
+46,Theega laagithe donka kadilinatlu,GPT-4 (cl100k),4,46,11.5,14,� | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+46,Theega laagithe donka kadilinatlu,GPT-4o (o200k),4,14,3.5,15,త | ీ | గ |  ల | ాగ | ితే |  డ | ొ | ంక |  క | ద | ిల | ిన | ట్లు
+46,Theega laagithe donka kadilinatlu,mBERT,4,16,4.0,18,త | ##ీ | ##గ | ల | ##ా | ##గి | ##తే | డ | ##ొ | ##ం | ##క | క | ##ది | ##లి | ##న | ##ట్లు
+46,Theega laagithe donka kadilinatlu,XLM-R,4,12,3.0,16,▁తీ | గ | ▁లా | గ | ితే | ▁డ | ొ | ంక | ▁క | ది | ల | ినట్లు
+46,Theega laagithe donka kadilinatlu,NLLB-200,4,13,3.25,17,▁తీ | గ | ▁లా | గి | తే | ▁డ | ొ | ంక | ▁క | ది | లి | న | ట్లు
+46,Theega laagithe donka kadilinatlu,mT5,4,11,2.75,20,▁తీ | గ | ▁ | లాగ | ితే | ▁డ | ొం | క | ▁క | దిల | ినట్లు
+47,Paamuki paalu posi penchinatlu,GPT-4 (cl100k),4,48,12.0,14,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+47,Paamuki paalu posi penchinatlu,GPT-4o (o200k),4,13,3.25,13,ప | ామ | ుక | ి |  ప | ాలు |  పో | స | ి |  పె | ంచ | ిన | ట్లు
+47,Paamuki paalu posi penchinatlu,mBERT,4,14,3.5,15,ప | ##ా | ##ము | ##కి | ప | ##ాలు | ప | ##ో | ##సి | ప | ##ెం | ##చి | ##న | ##ట్లు
+47,Paamuki paalu posi penchinatlu,XLM-R,4,9,2.25,14,▁పా | ము | కి | ▁ | పాలు | ▁పో | సి | ▁పెంచ | ినట్లు
+47,Paamuki paalu posi penchinatlu,NLLB-200,4,10,2.5,16,▁పా | ము | కి | ▁ప | ాలు | ▁పో | సి | ▁పెంచ | ిన | ట్లు
+47,Paamuki paalu posi penchinatlu,mT5,4,9,2.25,15,▁పా | ము | కి | ▁ప | ాలు | ▁పో | సి | ▁పెంచ | ినట్లు
+48,Morigey kukka karavadu,GPT-4 (cl100k),3,32,10.67,6,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+48,Morigey kukka karavadu,GPT-4o (o200k),3,10,3.33,5,మ | ొ | రిగ | ే |  క | ుక | ్క |  క | రవ | దు
+48,Morigey kukka karavadu,mBERT,3,10,3.33,7,మ | ##ొ | ##రి | ##గే | కు | ##క్క | క | ##ర | ##వ | ##దు
+48,Morigey kukka karavadu,XLM-R,3,9,3.0,8,▁మొ | రి | గే | ▁కు | క్క | ▁ | కర | వ | దు
+48,Morigey kukka karavadu,NLLB-200,3,8,2.67,8,▁మొ | రి | గే | ▁కుక్క | ▁క | ర | వ | దు
+48,Morigey kukka karavadu,mT5,3,8,2.67,8,▁మొ | రి | గే | ▁కు | క్క | ▁క | రవ | దు
+49,Aaru nelalu saavaasam chesthe vaaru veeravuthaaru,GPT-4 (cl100k),6,66,11.0,11,� | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+49,Aaru nelalu saavaasam chesthe vaaru veeravuthaaru,GPT-4o (o200k),6,15,2.5,11,ఆ | రు |  నెల | లు |  స | ావ | ాస | ం |  చేస్త | ే |  వారు |  వీ | రవ | ుత | ారు
+49,Aaru nelalu saavaasam chesthe vaaru veeravuthaaru,mBERT,6,21,3.5,11,ఆ | ##రు | న | ##ె | ##ల | ##లు | స | ##ా | ##వ | ##ాస | ##ం | చ | ##ే | ##స్ | ##తే | వారు | వ | ##ీ | ##ర | ##వు | ##తారు
+49,Aaru nelalu saavaasam chesthe vaaru veeravuthaaru,XLM-R,6,11,1.83,11,▁ఆరు | ▁నెల | లు | ▁సా | వాస | ం | ▁చేస్తే | ▁వారు | ▁వీర | వ | ుతారు
+49,Aaru nelalu saavaasam chesthe vaaru veeravuthaaru,NLLB-200,6,12,2.0,11,▁ఆరు | ▁నెల | లు | ▁సా | వా | సం | ▁చేస్తే | ▁వారు | ▁వీ | ర | వు | తారు
+49,Aaru nelalu saavaasam chesthe vaaru veeravuthaaru,mT5,6,14,2.33,12,▁ఆ | రు | ▁నెల | లు | ▁సా | వాస | ం | ▁చేస్త | ే | ▁ | వారు | ▁వీర | వ | ుతారు
+50,Evari picchi vaariki aanandam,GPT-4 (cl100k),4,42,10.5,9,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+50,Evari picchi vaariki aanandam,GPT-4o (o200k),4,11,2.75,9,ఎ | వ | రి |  ప | ిచ | ్చ | ి |  వారికి |  ఆన | ంద | ం
+50,Evari picchi vaariki aanandam,mBERT,4,9,2.25,11,ఎ | ##వరి | పి | ##చ్చి | వారి | ##కి | ఆ | ##నం | ##దం
+50,Evari picchi vaariki aanandam,XLM-R,4,5,1.25,11,▁ఎవరి | ▁పి | చ్చి | ▁వారికి | ▁ఆనందం
+50,Evari picchi vaariki aanandam,NLLB-200,4,6,1.5,10,▁ఎవరి | ▁పి | చ్చి | ▁వారికి | ▁ఆన | ందం
+50,Evari picchi vaariki aanandam,mT5,4,8,2.0,13,▁ఎ | వరి | ▁పి | చ్చి | ▁ | వారికి | ▁ఆన | ందం
+51,Pachhakaamerla rogiki lokamanthaa pachhagaane kanipisthundi,GPT-4 (cl100k),5,88,17.6,14,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+51,Pachhakaamerla rogiki lokamanthaa pachhagaane kanipisthundi,GPT-4o (o200k),5,20,4.0,12,ప | చ్చ | క | ామ | ె | ర్ల |  ర | ోగ | ికి |  లో | క | మ | ంత | ా |  ప | చ్చ | గ | ానే |  కనిప | ిస్తుంది
+51,Pachhakaamerla rogiki lokamanthaa pachhagaane kanipisthundi,mBERT,5,26,5.2,14,ప | ##చ్ | ##చ | ##క | ##ా | ##మ | ##ె | ##ర్ | ##ల | ర | ##ో | ##గి | ##కి | లో | ##క | ##మం | ##తా | ప | ##చ్ | ##చ | ##గా | ##నే | క | ##ని | ##పి | ##స్తుంది
+51,Pachhakaamerla rogiki lokamanthaa pachhagaane kanipisthundi,XLM-R,5,14,2.8,15,▁పచ్చ | కా | మె | ర్ల | ▁ | రోగ | ికి | ▁ | లోక | మ | ంతా | ▁పచ్చ | గానే | ▁కనిపిస్తుంది
+51,Pachhakaamerla rogiki lokamanthaa pachhagaane kanipisthundi,NLLB-200,5,18,3.6,14,▁ప | చ్చ | కా | మె | ర్ | ల | ▁రో | గి | కి | ▁లో | క | మ | ంతా | ▁ప | చ్చ | గానే | ▁కనిపి | స్తుంది
+51,Pachhakaamerla rogiki lokamanthaa pachhagaane kanipisthundi,mT5,5,16,3.2,16,▁ప | చ్చ | కా | మె | ర్ల | ▁ | రోగ | ికి | ▁లోక | మ | ంతా | ▁ప | చ్చ | గానే | ▁క | నిపిస్తుంది
+52,Ulli chese melu thalli koodaa cheyadu,GPT-4 (cl100k),6,54,9.0,10,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+52,Ulli chese melu thalli koodaa cheyadu,GPT-4o (o200k),6,11,1.83,10,ఉ | ల్లి |  చేసే |  మ | ే | లు |  త | ల్లి |  కూడా |  చేయ | దు
+52,Ulli chese melu thalli koodaa cheyadu,mBERT,6,13,2.17,15,ఉ | ##ల్లి | చేసే | మ | ##ే | ##లు | త | ##ల్లి | కూడా | చ | ##ే | ##య | ##దు
+52,Ulli chese melu thalli koodaa cheyadu,XLM-R,6,9,1.5,15,▁ఉ | ల్లి | ▁చేసే | ▁మే | లు | ▁తల్లి | ▁కూడా | ▁చేయ | దు
+52,Ulli chese melu thalli koodaa cheyadu,NLLB-200,6,9,1.5,16,▁ఉ | ల్లి | ▁చేసే | ▁మే | లు | ▁తల్లి | ▁కూడా | ▁చేయ | దు
+52,Ulli chese melu thalli koodaa cheyadu,mT5,6,11,1.83,16,▁ఉ | ల్లి | ▁చేసే | ▁మే | లు | ▁త | ల్లి | ▁ | కూడా | ▁చేయ | దు
+53,Gummadikaayala donga ante bhujaalu thadumukunnatlu,GPT-4 (cl100k),5,78,15.6,12,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+53,Gummadikaayala donga ante bhujaalu thadumukunnatlu,GPT-4o (o200k),5,20,4.0,12,గ | ుమ | ్మ | డ | ిక | ాయ | ల |  ద | ొ | ంగ |  అంటే |  భ | ు� | � | ాలు |  త | డ | ుమ | ుకున్న | ట్లు
+53,Gummadikaayala donga ante bhujaalu thadumukunnatlu,mBERT,5,23,4.6,15,గ | ##ు | ##మ్మ | ##డి | ##క | ##ా | ##య | ##ల | ద | ##ొ | ##ం | ##గ | అంటే | భ | ##ు | ##జా | ##లు | త | ##డు | ##ము | ##కు | ##న్న | ##ట్లు
+53,Gummadikaayala donga ante bhujaalu thadumukunnatlu,XLM-R,5,15,3.0,15,▁గు | మ్మ | డి | కాయ | ల | ▁దొంగ | ▁అంటే | ▁ | భుజ | ాలు | ▁త | డు | మ | ుకున్న | ట్లు
+53,Gummadikaayala donga ante bhujaalu thadumukunnatlu,NLLB-200,5,18,3.6,16,▁గు | మ్మ | డి | కా | య | ల | ▁దొ | ంగ | ▁అంటే | ▁భ | ు | జ | ాలు | ▁త | డు | ము | కున్న | ట్లు
+53,Gummadikaayala donga ante bhujaalu thadumukunnatlu,mT5,5,18,3.6,17,▁గు | మ్మ | డి | కాయ | ల | ▁ద | ొంగ | ▁అ | ంటే | ▁ | భు | జా | లు | ▁త | డు | మ | ుకున్న | ట్లు
+54,Chettu peru cheppi kaayalu ammadam,GPT-4 (cl100k),5,54,10.8,10,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | �
+54,Chettu peru cheppi kaayalu ammadam,GPT-4o (o200k),5,11,2.2,9,చ | ె | ట్టు |  పేరు |  చెప్ప | ి |  క | ాయ | లు |  అమ్మ | డం
+54,Chettu peru cheppi kaayalu ammadam,mBERT,5,15,3.0,10,చ | ##ెట్ | ##టు | పేరు | చ | ##ె | ##ప్ | ##పి | క | ##ా | ##య | ##లు | అ | ##మ్మ | ##డం
+54,Chettu peru cheppi kaayalu ammadam,XLM-R,5,9,1.8,14,▁చె | ట్టు | ▁పేరు | ▁చెప్పి | ▁ | కాయ | లు | ▁అమ్మ | డం
+54,Chettu peru cheppi kaayalu ammadam,NLLB-200,5,9,1.8,12,▁చె | ట్టు | ▁పేరు | ▁చెప్పి | ▁కా | య | లు | ▁అమ్మ | డం
+54,Chettu peru cheppi kaayalu ammadam,mT5,5,10,2.0,13,▁చె | ట్టు | ▁పే | రు | ▁చెప్పి | ▁ | కాయ | లు | ▁అమ్మ | డం
+55,Thadiguddatho gonthu koyadam,GPT-4 (cl100k),3,40,13.33,11,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+55,Thadiguddatho gonthu koyadam,GPT-4o (o200k),3,12,4.0,11,త | డ | ిగ | ుడ | ్డ | తో |  గొ | ంత | ు |  కో | య | డం
+55,Thadiguddatho gonthu koyadam,mBERT,3,14,4.67,16,త | ##డి | ##గు | ##డ్ | ##డ | ##తో | గ | ##ొ | ##ంత | ##ు | క | ##ో | ##య | ##డం
+55,Thadiguddatho gonthu koyadam,XLM-R,3,10,3.33,16,▁త | డి | గు | డ్ | డ | తో | ▁గొంతు | ▁కో | య | డం
+55,Thadiguddatho gonthu koyadam,NLLB-200,3,10,3.33,14,▁త | డి | గు | డ్డ | తో | ▁గొ | ంతు | ▁కో | య | డం
+55,Thadiguddatho gonthu koyadam,mT5,3,9,3.0,15,▁త | డి | గు | డ్డ | తో | ▁గొ | ంతు | ▁కో | యడం
+56,Munigithe gaanee lothu theliyadu,GPT-4 (cl100k),4,46,11.5,12,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | �
+56,Munigithe gaanee lothu theliyadu,GPT-4o (o200k),4,12,3.0,12,మ | ున | ిగ | ితే |  గ | ాన | ీ |  లో | త | ు |  తెలియ | దు
+56,Munigithe gaanee lothu theliyadu,mBERT,4,14,3.5,14,మ | ##ు | ##ని | ##గి | ##తే | గా | ##నీ | లో | ##తు | త | ##ె | ##లి | ##య | ##దు
+56,Munigithe gaanee lothu theliyadu,XLM-R,4,8,2.0,16,▁ము | ని | గ | ితే | ▁గానీ | ▁లో | తు | ▁తెలియదు
+56,Munigithe gaanee lothu theliyadu,NLLB-200,4,9,2.25,14,▁ము | ని | గి | తే | ▁గా | నీ | ▁లో | తు | ▁తెలియదు
+56,Munigithe gaanee lothu theliyadu,mT5,4,10,2.5,19,▁ | మున | ిగ | ితే | ▁గా | నీ | ▁లో | తు | ▁తెలియ | దు
+57,Pitta konchem kootha ghanam,GPT-4 (cl100k),4,34,8.5,11,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � |  � | � | � | � | � | �
+57,Pitta konchem kootha ghanam,GPT-4o (o200k),4,11,2.75,11,ప | ిట | ్ట |  కొ | ంచ | ె | ం |  క | ూత |  ఘ | నం
+57,Pitta konchem kootha ghanam,mBERT,4,13,3.25,16,పి | ##ట్ | ##ట | క | ##ొ | ##ం | ##చ | ##ెం | క | ##ూ | ##త | ఘ | ##నం
+57,Pitta konchem kootha ghanam,XLM-R,4,7,1.75,15,▁పి | ట్ట | ▁కొంచెం | ▁కూ | త | ▁ఘన | ం
+57,Pitta konchem kootha ghanam,NLLB-200,4,7,1.75,13,▁పి | ట్ట | ▁కొంచెం | ▁కూ | త | ▁ఘ | నం
+57,Pitta konchem kootha ghanam,mT5,4,9,2.25,16,▁పి | ట్ట | ▁కొం | చెం | ▁కూ | త | ▁ | ఘ | నం
+58,Rotlo thalapetti rokati potuku veravadamaa,GPT-4 (cl100k),5,64,12.8,15,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | �
+58,Rotlo thalapetti rokati potuku veravadamaa,GPT-4o (o200k),5,20,4.0,15,రో | ట | ్లో |  త | ల | ప | ె | ట్టి |  ర | ో | క | టి |  పో | ట | ుకు |  వె | రవ | డ | మ | ా
+58,Rotlo thalapetti rokati potuku veravadamaa,mBERT,5,23,4.6,16,ర | ##ో | ##ట్ల | ##ో | త | ##ల | ##ప | ##ెట్ | ##టి | ర | ##ో | ##క | ##టి | ప | ##ో | ##టు | ##కు | వ | ##ె | ##ర | ##వ | ##డ | ##మా
+58,Rotlo thalapetti rokati potuku veravadamaa,XLM-R,5,17,3.4,16,▁రో | ట్ | లో | ▁తల | పెట్ట | ి | ▁రో | క | టి | ▁పో | టు | కు | ▁వె | ర | వ | డ | మా
+58,Rotlo thalapetti rokati potuku veravadamaa,NLLB-200,5,16,3.2,16,▁రో | ట్లో | ▁తల | పె | ట్టి | ▁రో | క | టి | ▁పో | టు | కు | ▁వె | ర | వ | డ | మా
+58,Rotlo thalapetti rokati potuku veravadamaa,mT5,5,14,2.8,19,▁రో | ట్లో | ▁తల | పెట్టి | ▁రో | క | టి | ▁పో | టు | కు | ▁వె | రవ | డ | మా
+59,Shivudi aagna lenede cheemainaa kuttadu,GPT-4 (cl100k),5,58,11.6,13,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | �
+59,Shivudi aagna lenede cheemainaa kuttadu,GPT-4o (o200k),5,18,3.6,13,శ | ివ | ుడ | ి |  ఆ | జ | ్ఞ |  ల | ేన | ిద | ే |  చ | ీ | మైన | ా |  క | ుట్ట | దు
+59,Shivudi aagna lenede cheemainaa kuttadu,mBERT,5,18,3.6,15,శ | ##ి | ##వు | ##డి | ఆ | ##జ్ | ##ఞ | లేని | ##ద | ##ే | చ | ##ీ | ##మైన | ##ా | కు | ##ట్ | ##ట | ##దు
+59,Shivudi aagna lenede cheemainaa kuttadu,XLM-R,5,13,2.6,15,▁శివ | ుడి | ▁ఆ | జ్ఞ | ▁లేని | దే | ▁ | చీ | మైన | ా | ▁కు | ట్ట | దు
+59,Shivudi aagna lenede cheemainaa kuttadu,NLLB-200,5,13,2.6,13,▁శి | వు | డి | ▁ఆ | జ్ఞ | ▁లేని | దే | ▁చ | ీ | మైనా | ▁కు | ట్ట | దు
+59,Shivudi aagna lenede cheemainaa kuttadu,mT5,5,13,2.6,19,▁శివ | ుడి | ▁ఆ | జ్ఞ | ▁ | లేని | దే | ▁చ | ీమ | ైనా | ▁కు | ట్ట | దు
+60,Chethulu jodinchi namaskaaram pettadam,GPT-4 (cl100k),4,56,14.0,8,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | �
+60,Chethulu jodinchi namaskaaram pettadam,GPT-4o (o200k),4,12,3.0,8,చ | ేత | ులు |  జ | ోడ | ించి |  నమ | స | ్క | ారం |  పెట్ట | డం
+60,Chethulu jodinchi namaskaaram pettadam,mBERT,4,16,4.0,10,చ | ##ేత | ##ులు | జ | ##ో | ##డి | ##ంచి | న | ##మ | ##స్ | ##క | ##ారం | ప | ##ెట్ | ##ట | ##డం
+60,Chethulu jodinchi namaskaaram pettadam,XLM-R,4,10,2.5,9,▁చేతుల | ు | ▁జోడించ | ి | ▁న | మ | స్ | కారం | ▁పెట్ట | డం
+60,Chethulu jodinchi namaskaaram pettadam,NLLB-200,4,11,2.75,10,▁చే | తులు | ▁జో | డి | ంచి | ▁న | మ | స్క | ారం | ▁పెట్ట | డం
+60,Chethulu jodinchi namaskaaram pettadam,mT5,4,10,2.5,9,▁చేత | ులు | ▁జో | డ | ించి | ▁నమ | స్ | కారం | ▁పెట్ట | డం
+61,Gaaliki poye pelapindini Krishnaarpanam annatlu,GPT-4 (cl100k),5,78,15.6,15,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+61,Gaaliki poye pelapindini Krishnaarpanam annatlu,GPT-4o (o200k),5,19,3.8,15,గ | ాల | ికి |  పో | య | ే |  పే | ల | ప | ిండ | ిని |  క | ృష్ణ | ార | ్ప | ణ | ం |  అన్న | ట్లు
+61,Gaaliki poye pelapindini Krishnaarpanam annatlu,mBERT,5,23,4.6,17,గా | ##లి | ##కి | ప | ##ో | ##య | ##ే | ప | ##ే | ##ల | ##పి | ##ండి | ##ని | క | ##ృ | ##ష్ణ | ##ార | ##్ | ##ప | ##ణం | అ | ##న్న | ##ట్లు
+61,Gaaliki poye pelapindini Krishnaarpanam annatlu,XLM-R,5,15,3.0,18,▁గాలి | కి | ▁ | పోయే | ▁పే | ల | పి | ండి | ని | ▁కృష్ణా | ర్ | ప | ణం | ▁అన్న | ట్లు
+61,Gaaliki poye pelapindini Krishnaarpanam annatlu,NLLB-200,5,17,3.4,18,▁గ | ాలి | కి | ▁పో | యే | ▁పే | ల | పి | ండి | ని | ▁కృ | ష్ణ | ార | ్ప | ణం | ▁అన్న | ట్లు
+61,Gaaliki poye pelapindini Krishnaarpanam annatlu,mT5,5,15,3.0,20,▁గా | లికి | ▁ | పోయే | ▁పే | ల | పి | ండి | ని | ▁కృష్ణ | ార్ | ప | ణం | ▁అ | న్నట్లు
+62,Chaapa kinda neerulaa,GPT-4 (cl100k),3,26,8.67,10,� | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | �
+62,Chaapa kinda neerulaa,GPT-4o (o200k),3,8,2.67,10,చ | ాప |  క | ింద |  నీ | ర | ుల | ా
+62,Chaapa kinda neerulaa,mBERT,3,7,2.33,13,చ | ##ా | ##ప | కి | ##ంద | నీరు | ##లా
+62,Chaapa kinda neerulaa,XLM-R,3,5,1.67,13,▁చా | ప | ▁కింద | ▁నీరు | లా
+62,Chaapa kinda neerulaa,NLLB-200,3,6,2.0,14,▁చ | ాప | ▁కింద | ▁నీ | రు | లా
+62,Chaapa kinda neerulaa,mT5,3,7,2.33,15,▁చా | ప | ▁ | కింద | ▁నీ | రు | లా
+63,Aavu chelo mesthe dooda gattuna mesthundaa,GPT-4 (cl100k),6,62,10.33,18,� | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+63,Aavu chelo mesthe dooda gattuna mesthundaa,GPT-4o (o200k),6,18,3.0,18,ఆ | వ | ు |  చ | ే | లో |  మ | ేస్త | ే |  ద | ూడ |  గ | ట్ట | ున |  మ | ేస్త | ుంద | ా
+63,Aavu chelo mesthe dooda gattuna mesthundaa,mBERT,6,21,3.5,20,ఆ | ##వు | చ | ##ే | ##లో | మ | ##ే | ##స్ | ##తే | ద | ##ూ | ##డ | గ | ##ట్టు | ##న | మ | ##ే | ##స్ | ##తు | ##ంద | ##ా
+63,Aavu chelo mesthe dooda gattuna mesthundaa,XLM-R,6,15,2.5,22,▁ఆ | వు | ▁చే | లో | ▁మే | స్తే | ▁ | దూ | డ | ▁గ | ట్టు | న | ▁మే | స్తు | ందా
+63,Aavu chelo mesthe dooda gattuna mesthundaa,NLLB-200,6,14,2.33,21,▁ఆ | వు | ▁చే | లో | ▁మే | స్తే | ▁దూ | డ | ▁గ | ట్టు | న | ▁మే | స్తు | ందా
+63,Aavu chelo mesthe dooda gattuna mesthundaa,mT5,6,14,2.33,22,▁ఆ | వు | ▁చే | లో | ▁మే | స్తే | ▁ద | ూడ | ▁ | గట్ట | ున | ▁మే | స్తు | ందా
+64,Thala praanam naalika meediki raavadam,GPT-4 (cl100k),5,48,9.6,11,� | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+64,Thala praanam naalika meediki raavadam,GPT-4o (o200k),5,11,2.2,11,త | ల |  ప్ర | ాణ | ం |  నాల | ిక |  మీద | ికి |  రావ | డం
+64,Thala praanam naalika meediki raavadam,mBERT,5,15,3.0,11,త | ##ల | ప | ##్ర | ##ా | ##ణం | న | ##ాలి | ##క | మీద | ##ిక | ##ి | ర | ##ా | ##వడం
+64,Thala praanam naalika meediki raavadam,XLM-R,5,9,1.8,12,▁తల | ▁ప్రాణ | ం | ▁నా | లి | క | ▁మీద | ికి | ▁రావడం
+64,Thala praanam naalika meediki raavadam,NLLB-200,5,11,2.2,12,▁తల | ▁ప్రా | ణం | ▁న | ాల | ిక | ▁మీ | ది | కి | ▁రా | వడం
+64,Thala praanam naalika meediki raavadam,mT5,5,10,2.0,14,▁తల | ▁ప్రాణ | ం | ▁నా | లిక | ▁ | మీద | ికి | ▁రా | వడం
+65,Koti vidyalu kooti korake,GPT-4 (cl100k),4,40,10.0,11,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+65,Koti vidyalu kooti korake,GPT-4o (o200k),4,11,2.75,11,క | ో | టి |  విద్య | లు |  క | ూట | ి |  కొ | రక | ే
+65,Koti vidyalu kooti korake,mBERT,4,15,3.75,12,క | ##ో | ##టి | వి | ##ద్ | ##య | ##లు | క | ##ూ | ##టి | క | ##ొ | ##ర | ##క | ##ే
+65,Koti vidyalu kooti korake,XLM-R,4,9,2.25,13,▁కో | టి | ▁విద్య | లు | ▁కూ | టి | ▁కొ | ర | కే
+65,Koti vidyalu kooti korake,NLLB-200,4,9,2.25,13,▁కో | టి | ▁విద్య | లు | ▁కూ | టి | ▁కొ | ర | కే
+65,Koti vidyalu kooti korake,mT5,4,9,2.25,14,▁కో | టి | ▁విద్య | లు | ▁కూ | టి | ▁కొ | ర | కే
+66,Andani chandamaama kosam edavadam,GPT-4 (cl100k),4,40,10.0,10,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+66,Andani chandamaama kosam edavadam,GPT-4o (o200k),4,11,2.75,9,అ | ంద | ని |  చ | ంద | మ | ామ |  కోసం |  ఏడ | వ | డం
+66,Andani chandamaama kosam edavadam,mBERT,4,11,2.75,9,అ | ##ంద | ##ని | చ | ##ంద | ##మా | ##మ | కోసం | ఏ | ##డ | ##వడం
+66,Andani chandamaama kosam edavadam,XLM-R,4,10,2.5,12,▁అంద | ని | ▁చ | ంద | మా | మ | ▁కోసం | ▁ఏ | డ | వడం
+66,Andani chandamaama kosam edavadam,NLLB-200,4,10,2.5,9,▁అంద | ని | ▁చ | ంద | మా | మ | ▁కోసం | ▁ఏ | డవ | డం
+66,Andani chandamaama kosam edavadam,mT5,4,11,2.75,10,▁అంద | ని | ▁చ | ంద | మా | మ | ▁ | కోసం | ▁ఏ | డ | వడం
+67,Neeti meeda raathalu,GPT-4 (cl100k),3,24,8.0,7,� | � | � | � | � | � | � | � |  � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+67,Neeti meeda raathalu,GPT-4o (o200k),3,6,2.0,6,నీ | టి |  మీద |  ర | ాత | లు
+67,Neeti meeda raathalu,mBERT,3,5,1.67,8,నీటి | మీద | ర | ##ా | ##తలు
+67,Neeti meeda raathalu,XLM-R,3,4,1.33,8,▁నీటి | ▁మీద | ▁రా | తలు
+67,Neeti meeda raathalu,NLLB-200,3,4,1.33,8,▁నీటి | ▁మీద | ▁రా | తలు
+67,Neeti meeda raathalu,mT5,3,6,2.0,10,▁నీ | టి | ▁ | మీద | ▁రా | తలు
+68,Udataa bhakti,GPT-4 (cl100k),2,18,9.0,7,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+68,Udataa bhakti,GPT-4o (o200k),2,7,3.5,7,ఉ | డ | త | ా |  భ | క్త | ి
+68,Udataa bhakti,mBERT,2,5,2.5,12,ఉ | ##డ | ##తా | భ | ##క్తి
+68,Udataa bhakti,XLM-R,2,4,2.0,12,▁ఉ | డ | తా | ▁భక్తి
+68,Udataa bhakti,NLLB-200,2,5,2.5,11,▁ఉ | డ | తా | ▁భ | క్తి
+68,Udataa bhakti,mT5,2,5,2.5,13,▁ఉ | డ | తా | ▁భ | క్తి
+69,Pulini choosi nakka vaathalu pettukunnatlu,GPT-4 (cl100k),5,68,13.6,15,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+69,Pulini choosi nakka vaathalu pettukunnatlu,GPT-4o (o200k),5,13,2.6,13,ప | ుల | ిని |  చూస | ి |  న | క్క |  వ | ాత | లు |  పెట్ట | ుకున్న | ట్లు
+69,Pulini choosi nakka vaathalu pettukunnatlu,mBERT,5,18,3.6,19,ప | ##ుల | ##ి | ##ని | చ | ##ూ | ##సి | న | ##క్క | వ | ##ా | ##తలు | ప | ##ెట్ | ##టు | ##కు | ##న్న | ##ట్లు
+69,Pulini choosi nakka vaathalu pettukunnatlu,XLM-R,5,11,2.2,18,▁పు | లి | ని | ▁చూసి | ▁న | క్క | ▁వా | తలు | ▁పెట్ట | ుకున్న | ట్లు
+69,Pulini choosi nakka vaathalu pettukunnatlu,NLLB-200,5,11,2.2,18,▁పు | లి | ని | ▁చూసి | ▁న | క్క | ▁వా | తలు | ▁పెట్టు | కున్న | ట్లు
+69,Pulini choosi nakka vaathalu pettukunnatlu,mT5,5,13,2.6,20,▁ | పుల | ిని | ▁చూస | ి | ▁న | క్క | ▁ | వాత | లు | ▁పెట్ట | ుకున్న | ట్లు
+70,Chethi chamuru choosukovaadam,GPT-4 (cl100k),3,36,12.0,9,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+70,Chethi chamuru choosukovaadam,GPT-4o (o200k),3,9,3.0,9,చ | ేత | ి |  చ | మ | ురు |  చూస | ుకోవ | డం
+70,Chethi chamuru choosukovaadam,mBERT,3,12,4.0,11,చ | ##ేత | ##ి | చ | ##ము | ##రు | చ | ##ూ | ##సు | ##క | ##ో | ##వడం
+70,Chethi chamuru choosukovaadam,XLM-R,3,6,2.0,11,▁చేతి | ▁చ | ము | రు | ▁చూస | ుకోవడం
+70,Chethi chamuru choosukovaadam,NLLB-200,3,8,2.67,11,▁చే | తి | ▁చ | ము | రు | ▁చూ | సు | కోవడం
+70,Chethi chamuru choosukovaadam,mT5,3,7,2.33,13,▁చే | తి | ▁చ | ము | రు | ▁చూస | ుకోవడం
+71,Kannullo nippulu posukovaadam,GPT-4 (cl100k),3,52,17.33,9,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+71,Kannullo nippulu posukovaadam,GPT-4o (o200k),3,11,3.67,9,క | న్న | ుల్లో |  న | ిప | ్ప | ులు |  పో | స | ుకోవ | డం
+71,Kannullo nippulu posukovaadam,mBERT,3,15,5.0,9,క | ##న్న | ##ుల | ##్లో | న | ##ి | ##ప్ | ##పు | ##లు | ప | ##ో | ##సు | ##క | ##ో | ##వడం
+71,Kannullo nippulu posukovaadam,XLM-R,3,8,2.67,10,▁కన్న | ుల్లో | ▁ని | ప్పు | లు | ▁పో | స | ుకోవడం
+71,Kannullo nippulu posukovaadam,NLLB-200,3,9,3.0,10,▁క | న్ను | ల్లో | ▁ని | ప్పు | లు | ▁పో | సు | కోవడం
+71,Kannullo nippulu posukovaadam,mT5,3,8,2.67,11,▁కన్న | ుల్లో | ▁ని | ప్పు | లు | ▁పో | స | ుకోవడం
+72,Brahma padaartham,GPT-4 (cl100k),2,26,13.0,8,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | �
+72,Brahma padaartham,GPT-4o (o200k),2,7,3.5,8,బ | ్ర | హ | ్మ |  పద | ార్థ | ం
+72,Brahma padaartham,mBERT,2,10,5.0,11,బ | ##్ర | ##హ | ##్ | ##మ | ప | ##ద | ##ార | ##్ | ##థం
+72,Brahma padaartham,XLM-R,2,4,2.0,11,▁బ్రహ్మ | ▁పద | ార్థ | ం
+72,Brahma padaartham,NLLB-200,2,6,3.0,14,▁బ్ర | హ్ | మ | ▁పద | ార్థ | ం
+72,Brahma padaartham,mT5,2,5,2.5,12,▁ | బ్రహ్మ | ▁పద | ార్థ | ం
+73,Gomukha vyaaghram,GPT-4 (cl100k),2,26,13.0,11,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+73,Gomukha vyaaghram,GPT-4o (o200k),2,9,4.5,12,గ | ో | మ | ుఖ |  వ్య | ా� | � | ్ర | ం
+73,Gomukha vyaaghram,mBERT,2,9,4.5,15,గ | ##ో | ##ము | ##ఖ | వ | ##్య | ##ా | ##ఘ | ##్రం
+73,Gomukha vyaaghram,XLM-R,2,6,3.0,16,▁గో | ముఖ | ▁వ్యా | ఘ | ్ర | ం
+73,Gomukha vyaaghram,NLLB-200,2,5,2.5,14,▁గో | ముఖ | ▁వ్యా | ఘ | ్రం
+73,Gomukha vyaaghram,mT5,2,5,2.5,17,▁గో | ముఖ | ▁వ్యా | ఘ | ్రం
+74,Gaaradi vidya,GPT-4 (cl100k),2,20,10.0,9,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+74,Gaaradi vidya,GPT-4o (o200k),2,5,2.5,9,గ | ార | డ | ీ |  విద్య
+74,Gaaradi vidya,mBERT,2,7,3.5,11,గా | ##ర | ##డ | ##ీ | వి | ##ద్ | ##య
+74,Gaaradi vidya,XLM-R,2,4,2.0,11,▁గా | ర | డీ | ▁విద్య
+74,Gaaradi vidya,NLLB-200,2,4,2.0,10,▁గ | ార | డీ | ▁విద్య
+74,Gaaradi vidya,mT5,2,4,2.0,11,▁గా | ర | డీ | ▁విద్య
+75,Kantiki nidra kadupuki annam lekapovadam,GPT-4 (cl100k),5,62,12.4,12,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+75,Kantiki nidra kadupuki annam lekapovadam,GPT-4o (o200k),5,17,3.4,11,క | ంట | ికి |  న | ిద | ్ర |  క | డ | ుప | ుక | ి |  అన్న | ం |  లేక | ప | ోవ | డం
+75,Kantiki nidra kadupuki annam lekapovadam,mBERT,5,19,3.8,13,క | ##ంటి | ##కి | న | ##ి | ##ద్ | ##ర | క | ##డు | ##పు | ##కి | అ | ##న్న | ##ం | ల | ##ేక | ##ప | ##ో | ##వడం
+75,Kantiki nidra kadupuki annam lekapovadam,XLM-R,5,10,2.0,12,▁క | ంటి | కి | ▁నిద్ర | ▁కడుపు | కి | ▁అన్న | ం | ▁లే | కపోవడం
+75,Kantiki nidra kadupuki annam lekapovadam,NLLB-200,5,13,2.6,12,▁క | ంటి | కి | ▁నిద్ర | ▁క | డు | పు | కి | ▁అన్న | ం | ▁లే | కపో | వడం
+75,Kantiki nidra kadupuki annam lekapovadam,mT5,5,11,2.2,14,▁కం | టికి | ▁నిద్ర | ▁ | కడ | ుపు | కి | ▁అన్న | ం | ▁లే | కపోవడం
+76,Addhe intlo kaapuram unnatlu,GPT-4 (cl100k),4,50,12.5,8,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+76,Addhe intlo kaapuram unnatlu,GPT-4o (o200k),4,11,2.75,8,అ | ద్ద | ె |  ఇంట | ్లో |  క | ాప | ుర | ం |  ఉన్న | ట్లు
+76,Addhe intlo kaapuram unnatlu,mBERT,4,13,3.25,9,అ | ##ద్ | ##ద | ##ె | ఇ | ##ం | ##ట్ల | ##ో | క | ##ా | ##పురం | ఉన్న | ##ట్లు
+76,Addhe intlo kaapuram unnatlu,XLM-R,4,8,2.0,10,▁అ | ద్ద | ె | ▁ఇంట్లో | ▁కా | పురం | ▁ఉన్న | ట్లు
+76,Addhe intlo kaapuram unnatlu,NLLB-200,4,9,2.25,10,▁అ | ద్ద | ె | ▁ఇంట్లో | ▁కా | పు | రం | ▁ఉన్న | ట్లు
+76,Addhe intlo kaapuram unnatlu,mT5,4,9,2.25,12,▁అ | ద్ద | ె | ▁ఇం | ట్లో | ▁కా | పురం | ▁ఉన్న | ట్లు
+77,Engili chettho kaakini koodaa tholanatlu,GPT-4 (cl100k),5,60,12.0,16,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+77,Engili chettho kaakini koodaa tholanatlu,GPT-4o (o200k),5,13,2.6,15,ఎ | ంగ | ిల | ి |  చేత | ్త | ో |  కాక | ిని |  కూడా |  తో | లన | ట్లు
+77,Engili chettho kaakini koodaa tholanatlu,mBERT,5,17,3.4,20,ఎ | ##ం | ##గి | ##లి | చ | ##ేత | ##్ | ##తో | క | ##ాక | ##ి | ##ని | కూడా | తో | ##ల | ##న | ##ట్లు
+77,Engili chettho kaakini koodaa tholanatlu,XLM-R,5,13,2.6,19,▁ఎం | గి | లి | ▁చే | త్ | తో | ▁కాక | ిని | ▁కూడా | ▁తో | ల | న | ట్లు
+77,Engili chettho kaakini koodaa tholanatlu,NLLB-200,5,14,2.8,16,▁ఎ | ంగి | లి | ▁చే | త్ | తో | ▁కా | కి | ని | ▁కూడా | ▁తో | ల | న | ట్లు
+77,Engili chettho kaakini koodaa tholanatlu,mT5,5,13,2.6,20,▁ఎం | గిలి | ▁చే | త్ | తో | ▁ | కాక | ిని | ▁ | కూడా | ▁తో | లన | ట్లు
+78,Kaakarakaaya ante keekarakaaya annatlu,GPT-4 (cl100k),4,52,13.0,11,� | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+78,Kaakarakaaya ante keekarakaaya annatlu,GPT-4o (o200k),4,11,2.75,11,క | ాక | రక | ాయ |  అంటే |  క | ీక | రక | ాయ |  అన్న | ట్లు
+78,Kaakarakaaya ante keekarakaaya annatlu,mBERT,4,17,4.25,16,క | ##ాక | ##ర | ##క | ##ా | ##య | అంటే | క | ##ీ | ##క | ##ర | ##క | ##ా | ##య | అ | ##న్న | ##ట్లు
+78,Kaakarakaaya ante keekarakaaya annatlu,XLM-R,4,10,2.5,13,▁కా | కర | కాయ | ▁అంటే | ▁ | కీ | కర | కాయ | ▁అన్న | ట్లు
+78,Kaakarakaaya ante keekarakaaya annatlu,NLLB-200,4,11,2.75,13,▁కా | కర | కా | య | ▁అంటే | ▁కీ | కర | కా | య | ▁అన్న | ట్లు
+78,Kaakarakaaya ante keekarakaaya annatlu,mT5,4,10,2.5,12,▁కా | కర | కాయ | ▁అ | ంటే | ▁క | ీకర | కాయ | ▁అ | న్నట్లు
+79,Donga chethiki thaalaalu icchinatlu,GPT-4 (cl100k),4,52,13.0,11,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+79,Donga chethiki thaalaalu icchinatlu,GPT-4o (o200k),4,11,2.75,10,ద | ొ | ంగ |  చేత | ికి |  త | ాళ | ాలు |  ఇచ్చ | ిన | ట్లు
+79,Donga chethiki thaalaalu icchinatlu,mBERT,4,16,4.0,12,ద | ##ొ | ##ం | ##గ | చ | ##ేత | ##ిక | ##ి | త | ##ా | ##ళ | ##ాలు | ఇ | ##చ్చి | ##న | ##ట్లు
+79,Donga chethiki thaalaalu icchinatlu,XLM-R,4,8,2.0,11,▁దొంగ | ▁చేతి | కి | ▁తా | ళ | ాలు | ▁ఇచ్చిన | ట్లు
+79,Donga chethiki thaalaalu icchinatlu,NLLB-200,4,9,2.25,11,▁దొ | ంగ | ▁చే | తికి | ▁తా | ళ | ాలు | ▁ఇచ్చిన | ట్లు
+79,Donga chethiki thaalaalu icchinatlu,mT5,4,9,2.25,13,▁ద | ొంగ | ▁చేత | ికి | ▁తా | ళ | ాలు | ▁ఇచ్చ | ినట్లు
+80,Maatalu kotalu daatuthaayi kaani chethalu gadapa daatavu,GPT-4 (cl100k),7,70,10.0,14,� | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+80,Maatalu kotalu daatuthaayi kaani chethalu gadapa daatavu,GPT-4o (o200k),7,20,2.86,14,మ | ాట | లు |  కో | ట | లు |  ద | ాట | ుత | ాయి |  కానీ |  చేత | లు |  గ | డ | ప |  ద | ాట | వ | ు
+80,Maatalu kotalu daatuthaayi kaani chethalu gadapa daatavu,mBERT,7,21,3.0,17,మ | ##ా | ##టలు | క | ##ో | ##టలు | ద | ##ా | ##టు | ##తాయి | కానీ | చ | ##ేత | ##లు | గ | ##డ | ##ప | ద | ##ా | ##ట | ##వు
+80,Maatalu kotalu daatuthaayi kaani chethalu gadapa daatavu,XLM-R,7,13,1.86,22,▁మాటలు | ▁కోట | లు | ▁దాట | ుతాయి | ▁కానీ | ▁చే | తలు | ▁గ | డ | ప | ▁దాట | వు
+80,Maatalu kotalu daatuthaayi kaani chethalu gadapa daatavu,NLLB-200,7,16,2.29,20,▁మాటలు | ▁కో | ట | లు | ▁దా | టు | తాయి | ▁కానీ | ▁చే | తలు | ▁గ | డ | ప | ▁దా | ట | వు
+80,Maatalu kotalu daatuthaayi kaani chethalu gadapa daatavu,mT5,7,18,2.57,23,▁మాట | లు | ▁ | కోట | లు | ▁దా | ట | ుతాయి | ▁కా | నీ | ▁చేత | లు | ▁ | గడ | ప | ▁దా | ట | వు
+81,Eluka thoka thecchi endabettinatlu,GPT-4 (cl100k),4,54,13.5,12,� | � | � | � | � | � | � | � |  � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+81,Eluka thoka thecchi endabettinatlu,GPT-4o (o200k),4,14,3.5,12,ఎ | ల | ుక |  తో | క |  తె | చ్చ | ి |  ఎ | ండ | బ | ెట్ట | ిన | ట్లు
+81,Eluka thoka thecchi endabettinatlu,mBERT,4,16,4.0,12,ఎ | ##లు | ##క | తో | ##క | త | ##ె | ##చ్చి | ఎ | ##ం | ##డ | ##బ | ##ెట్ | ##టి | ##న | ##ట్లు
+81,Eluka thoka thecchi endabettinatlu,XLM-R,4,11,2.75,13,▁ఎ | లు | క | ▁తో | క | ▁తెచ్చ | ి | ▁ఎ | ండ | బెట్ట | ినట్లు
+81,Eluka thoka thecchi endabettinatlu,NLLB-200,4,12,3.0,13,▁ఎ | లు | క | ▁తో | క | ▁తె | చ్చి | ▁ఎ | ండ | బె | ట్టిన | ట్లు
+81,Eluka thoka thecchi endabettinatlu,mT5,4,11,2.75,14,▁ఎ | లు | క | ▁తో | క | ▁తెచ్చ | ి | ▁ఎ | ండ | బెట్ట | ినట్లు
+82,Kalalo koodaa oohinchani-di,GPT-4 (cl100k),3,34,11.33,8,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+82,Kalalo koodaa oohinchani-di,GPT-4o (o200k),3,10,3.33,8,క | ల | లో |  కూడా |  ఊ | హ | ించ | న | ి� | �ి
+82,Kalalo koodaa oohinchani-di,mBERT,3,10,3.33,9,క | ##లలో | కూడా | ఊ | ##హ | ##ి | ##ం | ##చన | ##ి | ##ది
+82,Kalalo koodaa oohinchani-di,XLM-R,3,6,2.0,9,▁కల | లో | ▁కూడా | ▁ఊహించ | ని | ది
+82,Kalalo koodaa oohinchani-di,NLLB-200,3,7,2.33,8,▁క | లలో | ▁కూడా | ▁ఊహ | ించ | ని | ది
+82,Kalalo koodaa oohinchani-di,mT5,3,8,2.67,11,▁కల | లో | ▁ | కూడా | ▁ఊ | హించ | ని | ది
+83,Kaalam kalisi raakapothe thaade paamai karusthundi,GPT-4 (cl100k),6,68,11.33,16,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+83,Kaalam kalisi raakapothe thaade paamai karusthundi,GPT-4o (o200k),6,18,3.0,15,కాల | ం |  కలిసి |  ర | ాక | ప | ోత | ే |  త | ాడ | ే |  ప | ామ | ై |  క | ర | ుస్త | ుంది
+83,Kaalam kalisi raakapothe thaade paamai karusthundi,mBERT,6,21,3.5,19,క | ##ాల | ##ం | క | ##లి | ##సి | ర | ##ాక | ##ప | ##ో | ##తే | త | ##ా | ##డే | ప | ##ా | ##మ | ##ై | క | ##రు | ##స్తుంది
+83,Kaalam kalisi raakapothe thaade paamai karusthundi,XLM-R,6,11,1.83,21,▁కాలం | ▁కలిసి | ▁రా | కపోతే | ▁తా | డే | ▁పా | మై | ▁క | రు | స్తుంది
+83,Kaalam kalisi raakapothe thaade paamai karusthundi,NLLB-200,6,11,1.83,19,▁కాలం | ▁కలిసి | ▁రా | కపోతే | ▁తా | డే | ▁పా | మై | ▁క | రు | స్తుంది
+83,Kaalam kalisi raakapothe thaade paamai karusthundi,mT5,6,13,2.17,23,▁ | కాలం | ▁క | లిసి | ▁రా | కపోతే | ▁తా | డే | ▁పా | మై | ▁క | రు | స్తుంది
+84,Guddeddu chelo paddatlu,GPT-4 (cl100k),3,44,14.67,11,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+84,Guddeddu chelo paddatlu,GPT-4o (o200k),3,12,4.0,11,గ | ుడ | ్డ | ె | ద్ద | ు |  చ | ే | లో |  ప | డ్డ | ట్లు
+84,Guddeddu chelo paddatlu,mBERT,3,14,4.67,12,గ | ##ు | ##డ్ | ##డ | ##ె | ##ద్ | ##దు | చ | ##ే | ##లో | ప | ##డ్ | ##డ | ##ట్లు
+84,Guddeddu chelo paddatlu,XLM-R,3,9,3.0,11,▁గుడ్ | డె | ద్ద | ు | ▁చే | లో | ▁ | పడ్డ | ట్లు
+84,Guddeddu chelo paddatlu,NLLB-200,3,9,3.0,12,▁గు | డ్డ | ె | ద్దు | ▁చే | లో | ▁ప | డ్డ | ట్లు
+84,Guddeddu chelo paddatlu,mT5,3,9,3.0,11,▁గు | డ్ | డె | ద్దు | ▁చే | లో | ▁ | పడ్డ | ట్లు
+85,Chintha chacchinaa pulupu chaavadu,GPT-4 (cl100k),4,44,11.0,15,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+85,Chintha chacchinaa pulupu chaavadu,GPT-4o (o200k),4,12,3.0,15,చ | ింత |  చ | చ్చ | ినా |  ప | ుల | ుప | ు |  చ | ావ | దు
+85,Chintha chacchinaa pulupu chaavadu,mBERT,4,13,3.25,15,చ | ##ి | ##ంత | చ | ##చ్చి | ##నా | ప | ##ులు | ##పు | చ | ##ా | ##వ | ##దు
+85,Chintha chacchinaa pulupu chaavadu,XLM-R,4,11,2.75,15,▁చి | ంత | ▁చ | చ్చి | నా | ▁ | పులు | పు | ▁చా | వ | దు
+85,Chintha chacchinaa pulupu chaavadu,NLLB-200,4,10,2.5,17,▁చి | ంత | ▁చ | చ్చిన | ా | ▁పు | లుపు | ▁చా | వ | దు
+85,Chintha chacchinaa pulupu chaavadu,mT5,4,11,2.75,17,▁చి | ంత | ▁చ | చ్చి | నా | ▁ | పులు | పు | ▁చా | వ | దు
+86,Chepa pillaki eetha nerpinchaalaa,GPT-4 (cl100k),4,46,11.5,12,� | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+86,Chepa pillaki eetha nerpinchaalaa,GPT-4o (o200k),4,11,2.75,12,చ | ేప |  పిల్ల | కి |  ఈ | త |  నే | ర్ప | ించ | ాల | ా
+86,Chepa pillaki eetha nerpinchaalaa,mBERT,4,17,4.25,14,చ | ##ే | ##ప | పి | ##ల్ | ##ల | ##కి | ఈ | ##త | న | ##ే | ##ర్ | ##పి | ##ం | ##చ | ##ాల | ##ా
+86,Chepa pillaki eetha nerpinchaalaa,XLM-R,4,11,2.75,13,▁చేప | ▁ | పిల్ల | కి | ▁ఈ | త | ▁నే | ర్ | పించ | ా | లా
+86,Chepa pillaki eetha nerpinchaalaa,NLLB-200,4,9,2.25,13,▁చేప | ▁పిల్ల | కి | ▁ఈ | త | ▁నే | ర్ | పించ | ాలా
+86,Chepa pillaki eetha nerpinchaalaa,mT5,4,10,2.5,15,▁చే | ప | ▁పిల్ల | కి | ▁ఈ | త | ▁నే | ర్ప | ించా | లా
+87,Theepi maatalatho thene pooyadam,GPT-4 (cl100k),4,38,9.5,8,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+87,Theepi maatalatho thene pooyadam,GPT-4o (o200k),4,13,3.25,8,త | ీప | ి |  మాట | ల | తో |  త | ేన | ె |  ప | ూ� | � | డం
+87,Theepi maatalatho thene pooyadam,mBERT,4,15,3.75,14,త | ##ీ | ##పి | మ | ##ా | ##ట | ##లతో | త | ##ే | ##న | ##ె | ప | ##ూ | ##య | ##డం
+87,Theepi maatalatho thene pooyadam,XLM-R,4,9,2.25,13,▁తీ | పి | ▁మాట | లతో | ▁తే | నె | ▁పూ | య | డం
+87,Theepi maatalatho thene pooyadam,NLLB-200,4,9,2.25,12,▁తీ | పి | ▁మాట | లతో | ▁తే | నె | ▁పూ | య | డం
+87,Theepi maatalatho thene pooyadam,mT5,4,8,2.0,13,▁తీ | పి | ▁మాట | లతో | ▁తే | నె | ▁పూ | యడం
+88,Dunnapothu meeda varsham kurisinatlu,GPT-4 (cl100k),4,56,14.0,7,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+88,Dunnapothu meeda varsham kurisinatlu,GPT-4o (o200k),4,14,3.5,7,ద | ున్న | ప | ోత | ు |  మీద |  వ | ర్ష | ం |  క | ుర | ిస | ిన | ట్లు
+88,Dunnapothu meeda varsham kurisinatlu,mBERT,4,15,3.75,10,ద | ##ు | ##న్న | ##ప | ##ో | ##తు | మీద | వ | ##ర్ | ##ష | ##ం | కు | ##రి | ##సిన | ##ట్లు
+88,Dunnapothu meeda varsham kurisinatlu,XLM-R,4,11,2.75,10,▁దు | న్న | పోత | ు | ▁మీద | ▁వర్ష | ం | ▁కు | రి | స | ినట్లు
+88,Dunnapothu meeda varsham kurisinatlu,NLLB-200,4,12,3.0,10,▁దు | న్న | పో | తు | ▁మీద | ▁వర్ | ష | ం | ▁కు | రి | సిన | ట్లు
+88,Dunnapothu meeda varsham kurisinatlu,mT5,4,13,3.25,11,▁ద | ున్న | పో | తు | ▁ | మీద | ▁వ | ర్ష | ం | ▁కు | రి | సిన | ట్లు
+89,Paalu thaagina chote padaga vippadam,GPT-4 (cl100k),5,46,9.2,9,� | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | �
+89,Paalu thaagina chote padaga vippadam,GPT-4o (o200k),5,13,2.6,9,ప | ాలు |  త | ాగ | ిన |  చోట | ే |  పడ | గ |  వి� | � | ్ప | డం
+89,Paalu thaagina chote padaga vippadam,mBERT,5,16,3.2,12,ప | ##ాలు | త | ##ా | ##గి | ##న | చ | ##ో | ##టే | ప | ##డ | ##గ | వి | ##ప్ | ##ప | ##డం
+89,Paalu thaagina chote padaga vippadam,XLM-R,5,12,2.4,11,▁ | పాలు | ▁తాగ | ిన | ▁ | చో | టే | ▁పడ | గ | ▁వి | ప్ప | డం
+89,Paalu thaagina chote padaga vippadam,NLLB-200,5,11,2.2,10,▁ప | ాలు | ▁తా | గిన | ▁చో | టే | ▁పడ | గ | ▁వి | ప్ప | డం
+89,Paalu thaagina chote padaga vippadam,mT5,5,12,2.4,13,▁ప | ాలు | ▁తా | గిన | ▁ | చో | టే | ▁పడ | గ | ▁వి | ప్ప | డం
+90,Baavilo kappalaa undadam,GPT-4 (cl100k),3,34,11.33,12,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+90,Baavilo kappalaa undadam,GPT-4o (o200k),3,8,2.67,12,బ | ావ | ిలో |  క | ప్ప | లా |  ఉండ | డం
+90,Baavilo kappalaa undadam,mBERT,3,12,4.0,14,బ | ##ా | ##వి | ##లో | క | ##ప్ | ##ప | ##లా | ఉ | ##ం | ##డ | ##డం
+90,Baavilo kappalaa undadam,XLM-R,3,7,2.33,14,▁బా | వి | లో | ▁క | ప్ప | లా | ▁ఉండడం
+90,Baavilo kappalaa undadam,NLLB-200,3,8,2.67,14,▁బా | వి | లో | ▁క | ప్ప | లా | ▁ఉండ | డం
+90,Baavilo kappalaa undadam,mT5,3,8,2.67,17,▁బా | వి | లో | ▁క | ప్ప | లా | ▁ఉండ | డం
+91,Mullu karratho podichinatlu,GPT-4 (cl100k),3,46,15.33,11,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+91,Mullu karratho podichinatlu,GPT-4o (o200k),3,12,4.0,9,మ | ుల | ్లు |  క | ర | ్ర | తో |  పొ | డ | ిచ | ిన | ట్లు
+91,Mullu karratho podichinatlu,mBERT,3,14,4.67,11,మ | ##ుల | ##్ | ##లు | క | ##ర్ | ##ర | ##తో | ప | ##ొ | ##డి | ##చి | ##న | ##ట్లు
+91,Mullu karratho podichinatlu,XLM-R,3,9,3.0,12,▁ము | ల్లు | ▁ | కర్ | ర | తో | ▁పొడి | చిన | ట్లు
+91,Mullu karratho podichinatlu,NLLB-200,3,10,3.33,14,▁ము | ల్లు | ▁క | ర | ్ర | తో | ▁పొ | డి | చిన | ట్లు
+91,Mullu karratho podichinatlu,mT5,3,9,3.0,14,▁ము | ల్లు | ▁క | ర్ర | తో | ▁పొ | డి | చిన | ట్లు
+92,Mattilo maanikyam,GPT-4 (cl100k),2,30,15.0,9,� | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+92,Mattilo maanikyam,GPT-4o (o200k),2,7,3.5,9,మ | ట్ట | ిలో |  మ | ాణ | ిక | ్యం
+92,Mattilo maanikyam,mBERT,2,8,4.0,12,మ | ##ట్టి | ##లో | మ | ##ా | ##ణి | ##క్ | ##యం
+92,Mattilo maanikyam,XLM-R,2,7,3.5,13,▁మ | ట్టి | లో | ▁మా | ణి | క్ | యం
+92,Mattilo maanikyam,NLLB-200,2,7,3.5,12,▁మ | ట్టి | లో | ▁మా | ణి | క్ | యం
+92,Mattilo maanikyam,mT5,2,7,3.5,14,▁మ | ట్టి | లో | ▁మా | ణ | ిక | ్యం
+93,Modatike mosam raavadam,GPT-4 (cl100k),3,32,10.67,9,� | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+93,Modatike mosam raavadam,GPT-4o (o200k),3,9,3.0,9,మ | ొ | ద | టికే |  మ | ో | సం |  రావ | డం
+93,Modatike mosam raavadam,mBERT,3,10,3.33,11,మొదటి | ##క | ##ే | మ | ##ో | ##స | ##ం | ర | ##ా | ##వడం
+93,Modatike mosam raavadam,XLM-R,3,5,1.67,10,▁మొదటి | కే | ▁మో | సం | ▁రావడం
+93,Modatike mosam raavadam,NLLB-200,3,6,2.0,10,▁మొదటి | కే | ▁మో | సం | ▁రా | వడం
+93,Modatike mosam raavadam,mT5,3,7,2.33,13,▁మొద | టి | కే | ▁మో | సం | ▁రా | వడం
+94,Vari pindilo uppu kalipinatlu,GPT-4 (cl100k),4,50,12.5,11,� | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+94,Vari pindilo uppu kalipinatlu,GPT-4o (o200k),4,12,3.0,12,వ | రి |  ప | ిండ | ిలో |  ఉ | ప్ప | ు |  కల | ిప | ిన | ట్లు
+94,Vari pindilo uppu kalipinatlu,mBERT,4,12,3.0,15,వరి | పి | ##ండి | ##లో | ఉప | ##్ | ##పు | క | ##లి | ##పి | ##న | ##ట్లు
+94,Vari pindilo uppu kalipinatlu,XLM-R,4,10,2.5,13,▁ | వరి | ▁పి | ండి | లో | ▁ఉ | ప్పు | ▁కలిపి | న | ట్లు
+94,Vari pindilo uppu kalipinatlu,NLLB-200,4,11,2.75,15,▁వ | రి | ▁పి | ండి | లో | ▁ఉ | ప్పు | ▁కలి | ప | ిన | ట్లు
+94,Vari pindilo uppu kalipinatlu,mT5,4,10,2.5,14,▁ | వరి | ▁పి | ండి | లో | ▁ఉ | ప్పు | ▁క | లిప | ినట్లు
+95,Vaapunu choosi balam anukovadam,GPT-4 (cl100k),4,42,10.5,10,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+95,Vaapunu choosi balam anukovadam,GPT-4o (o200k),4,10,2.5,9,వ | ాప | ును |  చూస | ి |  బ | లం |  అన | ుకోవ | డం
+95,Vaapunu choosi balam anukovadam,mBERT,4,14,3.5,12,వ | ##ా | ##పు | ##ను | చ | ##ూ | ##సి | బ | ##లం | అ | ##ను | ##క | ##ో | ##వడం
+95,Vaapunu choosi balam anukovadam,XLM-R,4,8,2.0,12,▁వా | పు | ను | ▁చూసి | ▁బల | ం | ▁అన | ుకోవడం
+95,Vaapunu choosi balam anukovadam,NLLB-200,4,8,2.0,12,▁వా | పు | ను | ▁చూసి | ▁బ | లం | ▁అను | కోవడం
+95,Vaapunu choosi balam anukovadam,mT5,4,9,2.25,15,▁వా | పు | ను | ▁చూస | ి | ▁బల | ం | ▁అన | ుకోవడం
+96,Vitthanam okadaithe mokka marokati vasthundaa,GPT-4 (cl100k),5,64,12.8,17,� | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+96,Vitthanam okadaithe mokka marokati vasthundaa,GPT-4o (o200k),5,17,3.4,17,వ | ిత | ్త | నం |  ఒక | ట | ైత | ే |  మొ | క్క |  మర | ొ | క | టి |  వస్త | ుంద | ా
+96,Vitthanam okadaithe mokka marokati vasthundaa,mBERT,5,21,4.2,17,వి | ##త్ | ##తన | ##ం | ఒక | ##ట | ##ై | ##తే | మ | ##ొ | ##క్క | మ | ##ర | ##ొ | ##క | ##టి | వ | ##స్ | ##తు | ##ంద | ##ా
+96,Vitthanam okadaithe mokka marokati vasthundaa,XLM-R,5,11,2.2,18,▁వి | త్త | నం | ▁ఒక | ట | ైతే | ▁మొక్క | ▁మరొక | టి | ▁వస్తుంద | ా
+96,Vitthanam okadaithe mokka marokati vasthundaa,NLLB-200,5,13,2.6,17,▁వి | త్త | నం | ▁ఒక | ట | ై | తే | ▁మ | ొక్క | ▁మరొక | టి | ▁వస్తు | ందా
+96,Vitthanam okadaithe mokka marokati vasthundaa,mT5,5,13,2.6,19,▁వి | త్త | నం | ▁ఒక | ట | ైతే | ▁మ | ొక్క | ▁మర | ొక | టి | ▁వస్తు | ందా
+97,Velugu venuka cheekati,GPT-4 (cl100k),3,32,10.67,8,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+97,Velugu venuka cheekati,GPT-4o (o200k),3,9,3.0,8,వ | ెల | ుగు |  వె | న | ుక |  చ | ీక | టి
+97,Velugu venuka cheekati,mBERT,3,12,4.0,11,వ | ##ె | ##లు | ##గు | వ | ##ె | ##ను | ##క | చ | ##ీ | ##క | ##టి
+97,Velugu venuka cheekati,XLM-R,3,6,2.0,10,▁వెలుగు | ▁వెనుక | ▁ | చీ | క | టి
+97,Velugu venuka cheekati,NLLB-200,3,6,2.0,11,▁వె | లుగు | ▁వెనుక | ▁చ | ీక | టి
+97,Velugu venuka cheekati,mT5,3,8,2.67,12,▁వె | లుగు | ▁వె | నుక | ▁ | చీ | క | టి
+98,Shani daapurinchinatlu,GPT-4 (cl100k),2,34,17.0,11,� | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+98,Shani daapurinchinatlu,GPT-4o (o200k),2,7,3.5,11,శ | ని |  ద | ాప | ుర | ించిన | ట్లు
+98,Shani daapurinchinatlu,mBERT,2,8,4.0,12,శ | ##ని | ద | ##ా | ##పు | ##రి | ##ంచిన | ##ట్లు
+98,Shani daapurinchinatlu,XLM-R,2,6,3.0,11,▁శ | ని | ▁దా | పు | రించ | ినట్లు
+98,Shani daapurinchinatlu,NLLB-200,2,7,3.5,12,▁శ | ని | ▁దా | పు | రించ | ిన | ట్లు
+98,Shani daapurinchinatlu,mT5,2,6,3.0,12,▁శ | ని | ▁దా | పుర | ించిన | ట్లు
+99,Samudramlo inguva kalipinatlu,GPT-4 (cl100k),3,48,16.0,16,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+99,Samudramlo inguva kalipinatlu,GPT-4o (o200k),3,12,4.0,16,స | మ | ుద | ్ర | ంలో |  ఇ | ంగ | ువ |  కల | ిప | ిన | ట్లు
+99,Samudramlo inguva kalipinatlu,mBERT,3,14,4.67,17,స | ##ము | ##ద్ | ##రం | ##లో | ఇ | ##ం | ##గు | ##వ | క | ##లి | ##పి | ##న | ##ట్లు
+99,Samudramlo inguva kalipinatlu,XLM-R,3,8,2.67,17,▁సముద్ర | ంలో | ▁ఇం | గు | వ | ▁కలిపి | న | ట్లు
+99,Samudramlo inguva kalipinatlu,NLLB-200,3,9,3.0,16,▁సముద్ర | ంలో | ▁ఇం | గు | వ | ▁కలి | ప | ిన | ట్లు
+99,Samudramlo inguva kalipinatlu,mT5,3,9,3.0,18,▁స | ముద్ర | ంలో | ▁ఇం | గు | వ | ▁క | లిప | ినట్లు
+100,Hanumanthudi eduta kuppiganthulu veyadam,GPT-4 (cl100k),4,60,15.0,10,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | �
+100,Hanumanthudi eduta kuppiganthulu veyadam,GPT-4o (o200k),4,17,4.25,10,హ | న | ుమ | ంత | ుడ | ి |  ఎద | ుట |  క | ుప | ్ప | ిగ | ంత | ులు |  వే� | � | డం
+100,Hanumanthudi eduta kuppiganthulu veyadam,mBERT,4,17,4.25,14,హ | ##ను | ##మం | ##తు | ##డి | ఎ | ##దు | ##ట | కు | ##ప్ | ##పి | ##గం | ##తులు | వ | ##ే | ##య | ##డం
+100,Hanumanthudi eduta kuppiganthulu veyadam,XLM-R,4,13,3.25,15,▁హ | ను | మంత | ుడి | ▁ఎ | దు | ట | ▁కు | ప్పి | గం | తులు | ▁వేయ | డం
+100,Hanumanthudi eduta kuppiganthulu veyadam,NLLB-200,4,13,3.25,14,▁హ | ను | మం | తు | డి | ▁ఎదు | ట | ▁కు | ప్పి | గం | తులు | ▁వేయ | డం
+100,Hanumanthudi eduta kuppiganthulu veyadam,mT5,4,12,3.0,16,▁హ | ను | మంత | ుడి | ▁ఎదు | ట | ▁కు | ప్పి | గం | తులు | ▁వే | యడం
+101,Pilichi pillanivvadam,GPT-4 (cl100k),2,36,18.0,9,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+101,Pilichi pillanivvadam,GPT-4o (o200k),2,9,4.5,9,ప | ిల | ి� | �ి |  పిల్ల | న | ివ | ్వ | డం
+101,Pilichi pillanivvadam,mBERT,2,9,4.5,9,పి | ##లి | ##చి | పి | ##ల్ | ##ల | ##ని | ##వ్ | ##వడం
+101,Pilichi pillanivvadam,XLM-R,2,8,4.0,10,▁పి | లి | చి | ▁ | పిల్ల | ని | వ్వ | డం
+101,Pilichi pillanivvadam,NLLB-200,2,6,3.0,10,▁పిలి | చి | ▁పిల్ల | ని | వ్వ | డం
+101,Pilichi pillanivvadam,mT5,2,6,3.0,13,▁పిల | ిచి | ▁పిల్ల | ని | వ్వ | డం
+102,Aalasyam amrutham visham,GPT-4 (cl100k),3,30,10.0,13,� | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | �
+102,Aalasyam amrutham visham,GPT-4o (o200k),3,9,3.0,13,ఆ | ల | స | ్యం |  అమ | ృత | ం |  విష | ం
+102,Aalasyam amrutham visham,mBERT,3,11,3.67,14,ఆ | ##ల | ##స్ | ##యం | అ | ##మ | ##ృ | ##తం | వి | ##ష | ##ం
+102,Aalasyam amrutham visham,XLM-R,3,9,3.0,18,▁ఆ | ల | స్ | యం | ▁అ | మృత | ం | ▁విష | ం
+102,Aalasyam amrutham visham,NLLB-200,3,8,2.67,15,▁ఆల | స్ | యం | ▁అమ | ృ | తం | ▁విష | ం
+102,Aalasyam amrutham visham,mT5,3,8,2.67,17,▁ఆల | స్య | ం | ▁అమ | ృత | ం | ▁విష | ం
+103,Gangigovu paalu garitadainanu chaalu,GPT-4 (cl100k),4,50,12.5,17,� | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | �
+103,Gangigovu paalu garitadainanu chaalu,GPT-4o (o200k),4,15,3.75,16,గ | ంగ | ిగ | ోవ | ు |  ప | ాలు |  గ | రి� | � | డ | ైన | ను |  చ | ాలు
+103,Gangigovu paalu garitadainanu chaalu,mBERT,4,16,4.0,20,గ | ##ం | ##గి | ##గ | ##ో | ##వు | ప | ##ాలు | గ | ##రి | ##ట | ##డ | ##ైన | ##ను | చ | ##ాలు
+103,Gangigovu paalu garitadainanu chaalu,XLM-R,4,13,3.25,21,▁గ | ంగి | గో | వు | ▁ | పాలు | ▁గ | రి | ట | డ | ైన | ను | ▁చాలు
+103,Gangigovu paalu garitadainanu chaalu,NLLB-200,4,13,3.25,20,▁గ | ంగి | గో | వు | ▁ప | ాలు | ▁గ | రి | ట | డైన | ను | ▁చ | ాలు
+103,Gangigovu paalu garitadainanu chaalu,mT5,4,13,3.25,22,▁గ | ంగి | గో | వు | ▁ప | ాలు | ▁ | గర | ిట | డై | నను | ▁చా | లు
+104,Vepa chettuki thene posinaa chedu podu,GPT-4 (cl100k),6,58,9.67,16,� | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | �
+104,Vepa chettuki thene posinaa chedu podu,GPT-4o (o200k),6,17,2.83,15,వ | ేప |  చె | ట్ట | ుక | ి |  త | ేన | ె |  పో | స | ినా |  చే� | � | ు |  పో | దు
+104,Vepa chettuki thene posinaa chedu podu,mBERT,6,20,3.33,16,వ | ##ే | ##ప | చ | ##ెట్ | ##టు | ##కి | త | ##ే | ##న | ##ె | ప | ##ో | ##సిన | ##ా | చ | ##ేదు | ప | ##ో | ##దు
+104,Vepa chettuki thene posinaa chedu podu,XLM-R,6,14,2.33,18,▁వే | ప | ▁చె | ట్టు | కి | ▁తే | నె | ▁పో | సి | నా | ▁చే | దు | ▁పో | దు
+104,Vepa chettuki thene posinaa chedu podu,NLLB-200,6,14,2.33,17,▁వే | ప | ▁చె | ట్టు | కి | ▁తే | నె | ▁పో | సిన | ా | ▁చే | దు | ▁పో | దు
+104,Vepa chettuki thene posinaa chedu podu,mT5,6,14,2.33,20,▁వే | ప | ▁చె | ట్టు | కి | ▁తే | నె | ▁పో | సి | నా | ▁చే | దు | ▁పో | దు
+105,Maata dakkithe praanam dakkinatle,GPT-4 (cl100k),4,52,13.0,14,� | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � |  � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | � | �
+105,Maata dakkithe praanam dakkinatle,GPT-4o (o200k),4,13,3.25,14,మ | ాట |  ద | క్క | ితే |  ప్ర | ాణ | ం |  ద | క్క | ిన | ట్ల | ే
+105,Maata dakkithe praanam dakkinatle,mBERT,4,17,4.25,16,మ | ##ా | ##ట | ద | ##క్క | ##ి | ##తే | ప | ##్ర | ##ా | ##ణం | ద | ##క్క | ##ి | ##న | ##ట్ల | ##ే
+105,Maata dakkithe praanam dakkinatle,XLM-R,4,9,2.25,19,▁మాట | ▁దక్క | ితే | ▁ప్రాణ | ం | ▁దక్క | ిన | ట్ | లే
+105,Maata dakkithe praanam dakkinatle,NLLB-200,4,11,2.75,17,▁మాట | ▁ద | క్కి | తే | ▁ప్రా | ణం | ▁ద | క్కి | న | ట్ | లే
+105,Maata dakkithe praanam dakkinatle,mT5,4,10,2.5,20,▁మాట | ▁ద | క్క | ితే | ▁ప్రాణ | ం | ▁ద | క్క | ిన | ట్లే

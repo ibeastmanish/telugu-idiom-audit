@@ -1,0 +1,80 @@
+# Telugu Idiom & Tokenizer Audit
+
+An empirical dataset of 105 everyday Telugu idioms and an automated tokenization audit measuring how standard AI tokenizers fragment Telugu script into raw bytes and isolated subwords.
+
+**Author:** Manish Tula ([github.com/ibeastmanish](https://github.com/ibeastmanish))  
+**Origin:** Warangal, Telangana, India
+
+***
+
+## Why I Built This
+
+In a single-screen cinema hall in Warangal, an on-screen character shouted a common Telugu idiom after walking into a trap:
+
+> **పప్పులో కాలు వేయడం** (*Pappulo kaalu veyadam*)  
+> Meaning: to make an embarrassing or costly blunder
+
+The English subtitle read: *"stepping into lentil soup."*
+
+Neural machine translation systems and language models assume meaning is compositional, building phrase meaning out of smaller token pieces. Idioms break that rule. Before attention layers even see the phrase, the tokenizer breaks agglutinative Telugu words into disconnected subwords or raw UTF-8 byte fragments, nudging models toward literal word-for-word translations.
+
+This repository collects 105 Telugu idioms in `data/idioms.csv` and runs `audit.py` across six widely used open-source and commercial tokenizers to measure the exact token overhead and subword splits.
+
+***
+
+## Measured Results (105 Idioms)
+
+Running `.venv/bin/python audit.py` across all 105 idioms in `data/idioms.csv` produces the following averages (stored in `results/summary.md` and `results/audit.csv`):
+
+| Tokenizer | Tokens per Telugu word | Telugu tokens per idiom | Tokens for the same literal idea in English |
+|---|---|---|---|
+| GPT-4 (`cl100k_base`) | 12.68 | 48.4 | 10.8 |
+| GPT-4o (`o200k_base`) | 3.28 | 12.4 | 10.6 |
+| mBERT | 3.86 | 14.7 | 12.6 |
+| XLM-R | 2.56 | 9.7 | 13.0 |
+| NLLB-200 | 2.72 | 10.3 | 12.7 |
+| mT5 | 2.67 | 10.2 | 14.1 |
+
+### What Actually Happens Inside the Tokenizers
+
+For **ID 1: `పప్పులో కాలు వేయడం`** (3 Telugu words):
+
+* **GPT-4 (`cl100k_base`, 32 tokens):** Splits the 3 words into 32 raw UTF-8 byte fragments (``), because Telugu characters fall outside its merged byte-pair vocabulary.
+* **GPT-4o (`o200k_base`, 8 tokens):** `ప | ప్ప | ులో |  క | ాలు |  వే |  | డం` (still breaks a single Telugu syllable across a UTF-8 byte boundary in `వేయడం`).
+* **mBERT (10 tokens):** `ప | ##ప్ | ##పు | ##లో | క | ##ాలు | వ | ##ే | ##య | ##డం`
+* **XLM-R (7 subwords):** `▁ప | ప్పు | లో | ▁ | కాలు | ▁వేయ | డం`
+* **NLLB-200 (7 subwords):** `▁ప | ప్పు | లో | ▁క | ాలు | ▁వేయ | డం`
+* **mT5 (7 subwords):** `▁ప | ప్పు | లో | ▁ | కాలు | ▁వే | యడం`
+
+Across all 105 idioms, `cl100k_base` requires **4.48x more tokens** for Telugu than for the English literal equivalent (48.4 vs 10.8 tokens per idiom), while multilingual SentencePiece models (`XLM-R`, `NLLB-200`, `mT5`) still strip case suffixes (`-లో`) away from root nouns (`పప్పు`), isolating the literal ingredient (*dal/lentils*) from the idiomatic construction.
+
+***
+
+## Repository Structure
+
+```text
+telugu-idiom-audit/
+├── audit.py            # Runs 6 real tokenizers (tiktoken + HuggingFace transformers)
+├── data/
+│   └── idioms.csv      # 105 Telugu idioms with transliteration, literal English, and meaning
+└── results/
+    ├── audit.csv       # 630 rows (105 idioms x 6 tokenizers) with exact subword pieces
+    └── summary.md      # Auto-generated summary tables
+```
+
+### Dataset Columns (`data/idioms.csv`)
+`id`, `telugu`, `transliteration`, `literal_english`, `meaning`, `example_sentence`, `source`, `mt_system`, `mt_output`, `mt_date`, `mt_correct`
+
+***
+
+## Reproducing the Audit
+
+```bash
+git clone https://github.com/ibeastmanish/telugu-idiom-audit.git
+cd telugu-idiom-audit
+python3 -m venv .venv
+.venv/bin/pip install tiktoken transformers sentencepiece protobuf
+.venv/bin/python audit.py
+```
+
+`audit.py` writes per-idiom subword splits to `results/audit.csv` and updates `results/summary.md`.
