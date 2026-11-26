@@ -67,7 +67,7 @@ telugu-idiom-audit/
 │   └── idioms.csv      # 105 Telugu idioms with transliteration, literal English, and meaning
 └── results/
     ├── audit.csv       # 630 rows (105 idioms x 6 tokenizers) with exact subword pieces
-    └── summary.md      # Auto-generated summary tables
+    └── summary.md      # Generated summary tables
 ```
 
 ### Dataset Columns (`data/idioms.csv`)
