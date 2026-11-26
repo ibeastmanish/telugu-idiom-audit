@@ -1,0 +1,9 @@
+{
+  "title": "Telugu Idiom and Tokenizer Audit: 105 everyday Telugu idioms and how six AI tokenizers split them",
+  "upload_type": "dataset",
+  "creators": [{"name": "Tula, Manish"}],
+  "description": "A dataset of 105 everyday Telugu idioms collected in Warangal, Telangana, India, with Telugu script, transliteration, literal English gloss, idiomatic meaning and source context, plus an audit of how six tokenizers (GPT-4 cl100k_base, GPT-4o o200k_base, mBERT, XLM-R, NLLB-200, mT5) fragment them. GPT-4's cl100k_base needs 48.1 tokens per Telugu idiom against 9.5 for the same literal idea in English (5.06 times more).",
+  "license": "cc-by-4.0",
+  "keywords": ["Telugu", "idioms", "tokenization", "low resource languages", "machine translation", "Indic NLP"],
+  "language": "tel"
+}

@@ -86,3 +86,21 @@ python3 -m venv .venv
 ```
 
 `audit.py` writes per idiom subword splits to `results/audit.csv` and updates `results/summary.md`.
+
+***
+
+## License
+
+The dataset and results are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The code (`audit.py`) is under the MIT License. See `LICENSE`.
+
+## Citation
+
+```bibtex
+@dataset{tula_2026_telugu_idioms,
+  author    = {Tula, Manish},
+  title     = {Telugu Idiom and Tokenizer Audit: 105 everyday Telugu idioms and how six AI tokenizers split them},
+  year      = {2026},
+  version   = {1.0.0},
+  url       = {https://github.com/ibeastmanish/telugu-idiom-audit}
+}
+```
